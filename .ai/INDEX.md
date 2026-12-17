@@ -39,6 +39,7 @@
 | 案 B ゆうぐれ: 相棒（F-07） | - | `.ai/design/mock/b-yuugure/partner.html` |
 | 案 C ほしあかり: 共通の CSS | - | `.ai/design/mock/c-hoshiakari/style.css` |
 | 案 C ほしあかり: 背景の仮の枠（画像の依頼 MES-003） | - | `.ai/design/mock/c-hoshiakari/bg.svg` |
+| 案 C ほしあかり: 背景の画像（画像の依頼 MES-003。マスターが生成） | - | `.ai/design/mock/master-images/20261217-e259a5b4-01.jpg` |
 | 案 C ほしあかり: ポムルの仮の枠（画像の依頼 MES-004） | - | `.ai/design/mock/c-hoshiakari/pomuru.svg` |
 | 案 C ほしあかり: ミズチャの仮の枠（画像の依頼 MES-005） | - | `.ai/design/mock/c-hoshiakari/mizucha.svg` |
 | 案 C ほしあかり: 卵の仮の枠（画像の依頼 MES-006） | - | `.ai/design/mock/c-hoshiakari/egg.svg` |
