@@ -95,10 +95,6 @@ h2{font-size:17px}
   linear-gradient(var(--gold),var(--gold)) right center/calc(50% - 18px) 1px no-repeat,
   var(--temple) center/22px 16px no-repeat}
 /* ボタン: 立体で艶がある。主=金、sub=大理石、keep=青緑、drop=テラコッタ */
-.btn::before,.btn::after{content:"";position:absolute;top:50%;width:8px;height:8px;margin-top:-4px;transform:rotate(45deg);background:radial-gradient(circle at 35% 30%,var(--teal-hi),var(--teal) 70%);border:1px solid var(--gold-dk);box-shadow:0 1px 1px rgba(60,40,10,.4);pointer-events:none}
-.btn::before{left:8px}
-.btn::after{right:8px}
-.btn.sub::before,.btn.sub::after,.btn.keep::before,.btn.keep::after,.btn.drop::before,.btn.drop::after{display:none}
 .btn:active,.tabs .on:active{transform:translateY(1px)}
 .btn{position:relative;display:flex;align-items:center;justify-content:center;min-height:52px;padding:8px 16px;border:1px solid var(--gold-dk);border-radius:8px;background:var(--metal);color:var(--btn-ink);text-shadow:0 1px 0 rgba(255,255,255,.7),0 -1px 0 rgba(74,52,16,.25);font-weight:800;font-size:17px;font-family:var(--serif);letter-spacing:.1em;text-decoration:none;text-align:center;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 -2px 0 rgba(143,107,38,.5),0 3px 6px rgba(60,40,10,.35)}
@@ -180,6 +176,13 @@ h2{font-size:17px}
 .tabs{display:flex;gap:8px}
 .tabs span{flex:1;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:14px 14px 4px 4px / 10px 10px 4px 4px;font-weight:700}
 .tabs .on{position:relative;background:var(--metal);color:var(--btn-ink);border-color:var(--gold-dk);text-shadow:0 1px 0 rgba(255,255,255,.7)}
+/* 主ボタン・選択中のタブ・金の札: マスターが生成した画像（MES-020）を横だけ 9 分割で伸ばす。両端 240px が宝石の飾り、中央は無地の金。文字は CSS で重ねる [assumed] */
+.btn:not(.sub):not(.keep):not(.drop),.tabs .on,.chip.gold{
+  background:transparent;border:1px solid transparent;border-radius:0;box-shadow:none;
+  border-image:url("../master-images/20261217-8c693277-01.png") 0 240 fill/0 52px/0 stretch}
+.btn:not(.sub):not(.keep):not(.drop){padding:8px 56px}
+.tabs .on{border-image-width:0 44px;padding:0 46px}
+.chip.gold{border-image-width:0 28px;padding:4px 30px}
 /* CLEAR: 金の帯の両端に月桂樹 */
 .clear{text-align:center;font-size:30px;font-weight:900;letter-spacing:.25em;padding:8px 44px;border:1px solid var(--gold-dk);border-radius:10px;
   background:var(--laurel-l) left 10px center/22px 28px no-repeat,var(--laurel-r) right 10px center/22px 28px no-repeat,var(--metal);
