@@ -8,30 +8,45 @@
 | MVP の定義（中心の体験・M1 の機能） | - | `.ai/mvp.md` |
 | 決めきれないこと・マスターへの問い | - | `.ai/open-questions.md` |
 | 画面のデザインの案の意図・違い・選んでもらう点 | - | `.ai/design/notes.md` |
-| 案 A 冒険: 共通の CSS | - | `.ai/design/mock/a-adventure/style.css` |
-| 案 A 冒険: トップ | - | `.ai/design/mock/a-adventure/index.html` |
-| 案 A 冒険: 2 人の登録（F-01） | - | `.ai/design/mock/a-adventure/register.html` |
-| 案 A 冒険: 初期診断（F-02） | - | `.ai/design/mock/a-adventure/diagnosis.html` |
-| 案 A 冒険: 孵化（F-03） | - | `.ai/design/mock/a-adventure/hatch.html` |
-| 案 A 冒険: 献立候補（F-04） | - | `.ai/design/mock/a-adventure/candidates.html` |
-| 案 A 冒険: 協力の絞り込み（F-05） | - | `.ai/design/mock/a-adventure/battle.html` |
-| 案 A 冒険: 決定とレシピ（F-06） | - | `.ai/design/mock/a-adventure/recipe.html` |
-| 案 A 冒険: 相棒（F-07） | - | `.ai/design/mock/a-adventure/partner.html` |
-| 案 B 食卓: 共通の CSS | - | `.ai/design/mock/b-table/style.css` |
-| 案 B 食卓: トップ | - | `.ai/design/mock/b-table/index.html` |
-| 案 B 食卓: 2 人の登録（F-01） | - | `.ai/design/mock/b-table/register.html` |
-| 案 B 食卓: 初期診断（F-02） | - | `.ai/design/mock/b-table/diagnosis.html` |
-| 案 B 食卓: 孵化（F-03） | - | `.ai/design/mock/b-table/hatch.html` |
-| 案 B 食卓: 献立候補（F-04） | - | `.ai/design/mock/b-table/candidates.html` |
-| 案 B 食卓: 協力の絞り込み（F-05） | - | `.ai/design/mock/b-table/battle.html` |
-| 案 B 食卓: 決定とレシピ（F-06） | - | `.ai/design/mock/b-table/recipe.html` |
-| 案 B 食卓: 相棒（F-07） | - | `.ai/design/mock/b-table/partner.html` |
-| 案 C クロス: 共通の CSS | - | `.ai/design/mock/c-cross/style.css` |
-| 案 C クロス: トップ | - | `.ai/design/mock/c-cross/index.html` |
-| 案 C クロス: 2 人の登録（F-01） | - | `.ai/design/mock/c-cross/register.html` |
-| 案 C クロス: 初期診断（F-02） | - | `.ai/design/mock/c-cross/diagnosis.html` |
-| 案 C クロス: 孵化（F-03） | - | `.ai/design/mock/c-cross/hatch.html` |
-| 案 C クロス: 献立候補（F-04） | - | `.ai/design/mock/c-cross/candidates.html` |
-| 案 C クロス: 協力の絞り込み（F-05） | - | `.ai/design/mock/c-cross/battle.html` |
-| 案 C クロス: 決定とレシピ（F-06） | - | `.ai/design/mock/c-cross/recipe.html` |
-| 案 C クロス: 相棒（F-07） | - | `.ai/design/mock/c-cross/partner.html` |
+| 案 A ひだまり: 共通の CSS | - | `.ai/design/mock/a-hidamari/style.css` |
+| 案 A ひだまり: 背景の絵 | - | `.ai/design/mock/a-hidamari/bg.svg` |
+| 案 A ひだまり: ポムルの絵 | - | `.ai/design/mock/a-hidamari/pomuru.svg` |
+| 案 A ひだまり: ミズチャの絵 | - | `.ai/design/mock/a-hidamari/mizucha.svg` |
+| 案 A ひだまり: 卵の絵 | - | `.ai/design/mock/a-hidamari/egg.svg` |
+| 案 A ひだまり: キメラレズの絵 | - | `.ai/design/mock/a-hidamari/kimerarezu.svg` |
+| 案 A ひだまり: タイトル | - | `.ai/design/mock/a-hidamari/index.html` |
+| 案 A ひだまり: 2 人の登録（F-01） | - | `.ai/design/mock/a-hidamari/register.html` |
+| 案 A ひだまり: 初期診断（F-02） | - | `.ai/design/mock/a-hidamari/diagnosis.html` |
+| 案 A ひだまり: 孵化（F-03） | - | `.ai/design/mock/a-hidamari/hatch.html` |
+| 案 A ひだまり: 献立候補（F-04） | - | `.ai/design/mock/a-hidamari/candidates.html` |
+| 案 A ひだまり: 協力の絞り込み（F-05） | - | `.ai/design/mock/a-hidamari/battle.html` |
+| 案 A ひだまり: 決定とレシピ（F-06） | - | `.ai/design/mock/a-hidamari/recipe.html` |
+| 案 A ひだまり: 相棒（F-07） | - | `.ai/design/mock/a-hidamari/partner.html` |
+| 案 B ゆうぐれ: 共通の CSS | - | `.ai/design/mock/b-yuugure/style.css` |
+| 案 B ゆうぐれ: 背景の絵 | - | `.ai/design/mock/b-yuugure/bg.svg` |
+| 案 B ゆうぐれ: ポムルの絵 | - | `.ai/design/mock/b-yuugure/pomuru.svg` |
+| 案 B ゆうぐれ: ミズチャの絵 | - | `.ai/design/mock/b-yuugure/mizucha.svg` |
+| 案 B ゆうぐれ: 卵の絵 | - | `.ai/design/mock/b-yuugure/egg.svg` |
+| 案 B ゆうぐれ: キメラレズの絵 | - | `.ai/design/mock/b-yuugure/kimerarezu.svg` |
+| 案 B ゆうぐれ: タイトル | - | `.ai/design/mock/b-yuugure/index.html` |
+| 案 B ゆうぐれ: 2 人の登録（F-01） | - | `.ai/design/mock/b-yuugure/register.html` |
+| 案 B ゆうぐれ: 初期診断（F-02） | - | `.ai/design/mock/b-yuugure/diagnosis.html` |
+| 案 B ゆうぐれ: 孵化（F-03） | - | `.ai/design/mock/b-yuugure/hatch.html` |
+| 案 B ゆうぐれ: 献立候補（F-04） | - | `.ai/design/mock/b-yuugure/candidates.html` |
+| 案 B ゆうぐれ: 協力の絞り込み（F-05） | - | `.ai/design/mock/b-yuugure/battle.html` |
+| 案 B ゆうぐれ: 決定とレシピ（F-06） | - | `.ai/design/mock/b-yuugure/recipe.html` |
+| 案 B ゆうぐれ: 相棒（F-07） | - | `.ai/design/mock/b-yuugure/partner.html` |
+| 案 C ほしあかり: 共通の CSS | - | `.ai/design/mock/c-hoshiakari/style.css` |
+| 案 C ほしあかり: 背景の絵 | - | `.ai/design/mock/c-hoshiakari/bg.svg` |
+| 案 C ほしあかり: ポムルの絵 | - | `.ai/design/mock/c-hoshiakari/pomuru.svg` |
+| 案 C ほしあかり: ミズチャの絵 | - | `.ai/design/mock/c-hoshiakari/mizucha.svg` |
+| 案 C ほしあかり: 卵の絵 | - | `.ai/design/mock/c-hoshiakari/egg.svg` |
+| 案 C ほしあかり: キメラレズの絵 | - | `.ai/design/mock/c-hoshiakari/kimerarezu.svg` |
+| 案 C ほしあかり: タイトル | - | `.ai/design/mock/c-hoshiakari/index.html` |
+| 案 C ほしあかり: 2 人の登録（F-01） | - | `.ai/design/mock/c-hoshiakari/register.html` |
+| 案 C ほしあかり: 初期診断（F-02） | - | `.ai/design/mock/c-hoshiakari/diagnosis.html` |
+| 案 C ほしあかり: 孵化（F-03） | - | `.ai/design/mock/c-hoshiakari/hatch.html` |
+| 案 C ほしあかり: 献立候補（F-04） | - | `.ai/design/mock/c-hoshiakari/candidates.html` |
+| 案 C ほしあかり: 協力の絞り込み（F-05） | - | `.ai/design/mock/c-hoshiakari/battle.html` |
+| 案 C ほしあかり: 決定とレシピ（F-06） | - | `.ai/design/mock/c-hoshiakari/recipe.html` |
+| 案 C ほしあかり: 相棒（F-07） | - | `.ai/design/mock/c-hoshiakari/partner.html` |
