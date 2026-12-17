@@ -25,6 +25,7 @@
 | 案 A ひだまり: 相棒（F-07） | - | `.ai/design/mock/a-hidamari/partner.html` |
 | 案 B ゆうぐれ: 共通の CSS | - | `.ai/design/mock/b-yuugure/style.css` |
 | 案 B ゆうぐれ: 背景の仮の枠（画像の依頼 MES-002） | - | `.ai/design/mock/b-yuugure/bg.svg` |
+| 案 B ゆうぐれ: 背景の画像（画像の依頼 MES-002。マスターが生成） | - | `.ai/design/mock/master-images/20261217-dedb463a-01.jpg` |
 | 案 B ゆうぐれ: ポムルの仮の枠（画像の依頼 MES-004） | - | `.ai/design/mock/b-yuugure/pomuru.svg` |
 | 案 B ゆうぐれ: ミズチャの仮の枠（画像の依頼 MES-005） | - | `.ai/design/mock/b-yuugure/mizucha.svg` |
 | 案 B ゆうぐれ: 卵の仮の枠（画像の依頼 MES-006） | - | `.ai/design/mock/b-yuugure/egg.svg` |
