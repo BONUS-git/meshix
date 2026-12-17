@@ -15,7 +15,7 @@
 | 画面のデザインの案の意図・違い・選んでもらう点 | - | `.ai/design/notes.md` |
 | 案 A ひだまり: 共通の CSS | - | `.ai/design/mock/a-hidamari/style.css` |
 | 案 A ひだまり: 背景の仮の枠（画像の依頼 MES-001） | - | `.ai/design/mock/a-hidamari/bg.svg` |
-| 案 A ひだまり: 背景の画像（画像の依頼 MES-001。マスターが生成） | - | `.ai/design/mock/master-images/20261217-b4a36154-01.jpg` |
+| 案 A ひだまり: 背景の画像（画像の依頼 MES-001。マスターが生成） | - | `.ai/design/mock/master-images/20261217-2d27a0ff-01.jpg` |
 | 案 A ひだまり: ポムルの仮の枠（画像の依頼 MES-004） | - | `.ai/design/mock/a-hidamari/pomuru.svg` |
 | 3 案共通: ポムルの画像（画像の依頼 MES-004。マスターが生成） | - | `.ai/design/mock/master-images/20261217-32cb2bfd-01.png` |
 | 案 A ひだまり: ミズチャの仮の枠（画像の依頼 MES-005） | - | `.ai/design/mock/a-hidamari/mizucha.svg` |
