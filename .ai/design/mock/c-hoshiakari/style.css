@@ -104,7 +104,11 @@ h2{font-size:17px}
 .btn.sub,.btn.keep{border-image:none;filter:none;padding:8px 16px;border-radius:8px}
 .btn.drop{padding:8px 16px}
 .btn.sub{background:var(--marble-face);color:var(--ink);border:2px solid var(--gold);font-weight:700;font-size:16px;min-height:48px;text-shadow:0 1px 0 #fff;box-shadow:var(--lift),var(--frame)}
-.btn.keep{background:linear-gradient(180deg,rgba(255,255,255,.22) 0,rgba(255,255,255,.05) 50%,rgba(0,0,0,.06) 51%,rgba(255,255,255,.1) 100%),linear-gradient(180deg,#26787C,#1E6E73 50%,#185B60);color:#fff;border-color:#0F4A4E;text-shadow:0 1px 1px rgba(0,0,0,.45);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -2px 0 rgba(0,0,0,.2),0 3px 6px rgba(15,60,60,.4)}
+/* 「残す」の板: マスターが生成した画像（MES-021）を 9 分割で伸ばす。.btn.drop と同じ形。周りは透過なので影は drop-shadow [assumed] */
+.btn.keep{background:none;color:#fff;border:1px solid transparent;
+  border-image:url("../master-images/20261217-1b23dca3-01.png") 40 230 fill/12px 69px/0 stretch;
+  box-shadow:none;filter:drop-shadow(0 3px 3px rgba(15,60,60,.35));
+  text-shadow:0 1px 2px rgba(0,0,0,.55)}
 /* 「外す」の板: マスターが生成した画像（MES-022）を 9 分割で伸ばす。上下 40px・左右 230px が飾りと縁、中央は無地で伸ばす。周りは透過なので影は drop-shadow [assumed] */
 .btn.drop{background:none;color:#fff;border:1px solid transparent;
   border-image:url("../master-images/20261217-8e1977a4-01.png") 40 230 fill/12px 69px/0 stretch;
