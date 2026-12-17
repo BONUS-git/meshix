@@ -43,3 +43,11 @@
 | 画像の依頼: 卵・段階 3/5（MES-006） | - | `.ai/tickets/MES-006.md` |
 | 画像の依頼のプロンプトをアニメ調に書き直す（MES-007。指摘 C-001） | - | `.ai/tickets/MES-007.md` |
 | 設計の文書: ブリーフの節ごとの対応を書く（MES-008） | - | `.ai/tickets/MES-008-brief-map.md` |
+| 画像の依頼: 部品・大理石の面（MES-016） | - | `.ai/tickets/MES-016.md` |
+| 画像の依頼: 部品・窓の金の縁（MES-017） | - | `.ai/tickets/MES-017.md` |
+| 画像の依頼: 部品・破風（MES-018） | - | `.ai/tickets/MES-018.md` |
+| 画像の依頼: 部品・柱（MES-019） | - | `.ai/tickets/MES-019.md` |
+| 画像の依頼: 部品・主ボタンの金の板（MES-020） | - | `.ai/tickets/MES-020.md` |
+| 画像の依頼: 部品・「残す」の青緑の板（MES-021） | - | `.ai/tickets/MES-021.md` |
+| 画像の依頼: 部品・「外す」のテラコッタの板（MES-022） | - | `.ai/tickets/MES-022.md` |
+| 画像の依頼: 部品・金のメダル（MES-023） | - | `.ai/tickets/MES-023.md` |
