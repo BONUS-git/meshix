@@ -21,7 +21,7 @@
 | 案 A ひだまり: ミズチャの仮の枠（画像の依頼 MES-005） | - | `.ai/design/mock/a-hidamari/mizucha.svg` |
 | 3 案共通: ミズチャの画像（画像の依頼 MES-005。マスターが生成） | - | `.ai/design/mock/master-images/20261217-b26edf20-01.png` |
 | 案 A ひだまり: 卵の仮の枠（画像の依頼 MES-006） | - | `.ai/design/mock/a-hidamari/egg.svg` |
-| 案 A ひだまり: 卵の画像（画像の依頼 MES-006。マスターが生成。3 案共通） | - | `.ai/design/mock/master-images/20261217-d4b9fe0d-01.png` |
+| 案 A ひだまり: 卵の画像（画像の依頼 MES-006。マスターが生成。3 案共通） | - | `.ai/design/mock/master-images/20261217-a5e26a12-01.png` |
 | 案 A ひだまり: キメラレズの絵 | - | `.ai/design/mock/a-hidamari/kimerarezu.svg` |
 | 案 A ひだまり: タイトル | - | `.ai/design/mock/a-hidamari/index.html` |
 | 案 A ひだまり: 2 人の登録（F-01） | - | `.ai/design/mock/a-hidamari/register.html` |
@@ -37,7 +37,7 @@
 | 案 B ゆうぐれ: ポムルの仮の枠（画像の依頼 MES-004） | - | `.ai/design/mock/b-yuugure/pomuru.svg` |
 | 案 B ゆうぐれ: ミズチャの仮の枠（画像の依頼 MES-005） | - | `.ai/design/mock/b-yuugure/mizucha.svg` |
 | 案 B ゆうぐれ: 卵の仮の枠（画像の依頼 MES-006） | - | `.ai/design/mock/b-yuugure/egg.svg` |
-| 案 B ゆうぐれ: 卵の画像（画像の依頼 MES-006。マスターが生成。3 案共通） | - | `.ai/design/mock/master-images/20261217-d4b9fe0d-01.png` |
+| 案 B ゆうぐれ: 卵の画像（画像の依頼 MES-006。マスターが生成。3 案共通） | - | `.ai/design/mock/master-images/20261217-a5e26a12-01.png` |
 | 案 B ゆうぐれ: キメラレズの絵 | - | `.ai/design/mock/b-yuugure/kimerarezu.svg` |
 | 案 B ゆうぐれ: タイトル | - | `.ai/design/mock/b-yuugure/index.html` |
 | 案 B ゆうぐれ: 2 人の登録（F-01） | - | `.ai/design/mock/b-yuugure/register.html` |
@@ -53,7 +53,7 @@
 | 案 C ほしあかり: ポムルの仮の枠（画像の依頼 MES-004） | - | `.ai/design/mock/c-hoshiakari/pomuru.svg` |
 | 案 C ほしあかり: ミズチャの仮の枠（画像の依頼 MES-005） | - | `.ai/design/mock/c-hoshiakari/mizucha.svg` |
 | 案 C ほしあかり: 卵の仮の枠（画像の依頼 MES-006） | - | `.ai/design/mock/c-hoshiakari/egg.svg` |
-| 案 C ほしあかり: 卵の画像（画像の依頼 MES-006。マスターが生成。3 案共通） | - | `.ai/design/mock/master-images/20261217-d4b9fe0d-01.png` |
+| 案 C ほしあかり: 卵の画像（画像の依頼 MES-006。マスターが生成。3 案共通） | - | `.ai/design/mock/master-images/20261217-a5e26a12-01.png` |
 | 案 C ほしあかり: キメラレズの絵 | - | `.ai/design/mock/c-hoshiakari/kimerarezu.svg` |
 | 案 C ほしあかり: タイトル | - | `.ai/design/mock/c-hoshiakari/index.html` |
 | 案 C ほしあかり: 2 人の登録（F-01） | - | `.ai/design/mock/c-hoshiakari/register.html` |
