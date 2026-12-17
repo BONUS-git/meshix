@@ -9,7 +9,7 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;min-height:100vh;color:var(--ink);overflow-wrap:anywhere;
   font:16px/1.6 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;
-  background:#F4B8CF url("../master-images/20261217-92290108-01.jpg") center top/cover no-repeat fixed}
+  background:#F4B8CF url("../master-images/20261217-d279636d-01.jpg") center top/cover no-repeat fixed}
 .app{max-width:480px;margin:0 auto;padding:12px 16px 40px;display:flex;flex-direction:column;gap:12px}
 p,ul,ol{margin:0}
 h1,h2{margin:0;line-height:1.35;color:var(--ink)}
