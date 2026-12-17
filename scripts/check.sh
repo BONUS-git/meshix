@@ -44,4 +44,19 @@ done
 # gaps の G の番号が重ならない（MES-027）
 dup=$(grep -oE '^\| G-[0-9]+' .ai/gaps.md | sort | uniq -d)
 [ -z "$dup" ] || { echo "gaps: G の番号が重なる: $dup" >&2; exit 1; }
+# ユースケース図（MES-029）
+uc=.ai/diagrams/usecase.md
+test -s "$uc" || { echo "図がない: $uc" >&2; exit 1; }
+n=$(grep -c '^```mermaid' "$uc" || true)
+[ "$n" -eq 1 ] || { echo "usecase: mermaid のブロックが $n 個" >&2; exit 1; }
+for l in '^- FR: F-' '^- ADR: ' '^- 確かめた M: M1$'; do
+    grep -q -- "$l" "$uc" || { echo "usecase: 「$l」の行がない" >&2; exit 1; }
+done
+body=$(awk '/^```mermaid/ {f=1; next} f && /^```/ {f=0} f' "$uc")
+for f in $fids; do
+    printf '%s\n' "$body" | grep -qF -- "$f" || { echo "usecase: $f が図にない" >&2; exit 1; }
+done
+for p in .ai/diagrams/usecase.md .ai/tickets/MES-029-usecase-diagram.md; do
+    grep -qF "\`$p\`" .ai/INDEX.md || { echo "INDEX に $p の行がない" >&2; exit 1; }
+done
 echo "check: ok"
