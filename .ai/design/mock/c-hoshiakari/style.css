@@ -1,9 +1,19 @@
-/* 案 C ほしあかり: 夜の星空。盤は 3×2 の星の札 */
+/* 案 C ほしあかり: 神殿・ダンジョン調。石の祭壇・金の二重線・アーチ・柱。盤は 3×2 の石の札 */
 :root{
   --win:#1F1B47; --ink:#F5F2FF; --sub:#D2CBF5; --line:#FFD86B;
   --main:#FFD86B; --btn-ink:#2A2150; --soft:#245A55; --ng:#5E2448; --pick:#9FF0D8;
   --hp:#FF8FB1; --track:#3A3480; --msg:#0E0C2B; --msg-ink:#FFFFFF;
-  --shadow:0 4px 0 rgba(0,0,0,.35);
+  --stone:#16133A; --stone-hi:#2A2560; --gold-dk:#B8963E;
+  --shadow:0 4px 0 rgba(0,0,0,.45);
+  /* 石の面: グラデーションに薄い石目 */
+  --slab:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 7px),
+         repeating-linear-gradient(90deg,rgba(0,0,0,.08) 0 1px,transparent 1px 11px),
+         linear-gradient(180deg,var(--stone-hi),var(--win) 55%,var(--stone));
+  /* 金の二重線（外 3px の金・内に細い金の線） */
+  --dbl:inset 0 0 0 3px var(--win),inset 0 0 0 4px var(--gold-dk);
+  --serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP","Times New Roman",serif;
+  /* 四隅の唐草・菱形（data: の SVG） */
+  --corner:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 1h9M1 1v9M4 4h4M4 4v4' fill='none' stroke='%23FFD86B' stroke-width='1.5'/%3E%3Cpath d='M10 1l2 2-2 2-2-2z' fill='%23FFD86B'/%3E%3C/svg%3E");
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -12,52 +22,76 @@ body{margin:0;min-height:100vh;color:var(--ink);overflow-wrap:anywhere;
   background:#2E2670 url("../master-images/20261217-74232e5e-01.jpg") center top/cover no-repeat fixed}
 .app{max-width:480px;margin:0 auto;padding:12px 16px 40px;display:flex;flex-direction:column;gap:12px}
 p,ul,ol{margin:0}
-h1,h2{margin:0;line-height:1.35;color:var(--ink)}
-h1{font-size:22px;background:var(--win);border:3px solid var(--line);border-radius:18px;padding:8px 14px;box-shadow:var(--shadow);text-align:center}
+h1,h2{margin:0;line-height:1.35;color:var(--ink);font-family:var(--serif)}
+/* 見出し: 上辺がアーチ・柱頭の飾り */
+h1{font-size:22px;background:var(--slab);border:3px solid var(--line);border-radius:28px 28px 4px 4px / 18px 18px 4px 4px;padding:10px 14px 8px;box-shadow:var(--shadow),var(--dbl);text-align:center;letter-spacing:.06em;position:relative}
+h1::before,h1::after{content:"◆";position:absolute;top:50%;transform:translateY(-50%);font-size:10px;color:var(--main)}
+h1::before{left:10px}
+h1::after{right:10px}
 h2{font-size:17px}
-.app>h2{align-self:flex-start;background:var(--win);border:3px solid var(--line);border-radius:14px;padding:4px 12px;box-shadow:var(--shadow)}
-.logo{font-size:34px;letter-spacing:.08em;padding:10px 14px}
+.app>h2{align-self:flex-start;background:var(--slab);border:3px solid var(--line);border-radius:16px 16px 4px 4px / 10px 10px 4px 4px;padding:4px 14px;box-shadow:var(--shadow),var(--dbl);letter-spacing:.05em}
+.logo{font-size:34px;letter-spacing:.14em;padding:14px 28px 10px}
+.logo::before{content:"◆─────◆";position:static;transform:none;display:block;font-size:11px;letter-spacing:0;color:var(--main);line-height:1;margin-bottom:6px}
+.logo::after{content:"◆─────◆";position:static;transform:none;display:block;font-size:11px;letter-spacing:0;color:var(--main);line-height:1;margin-top:6px}
 .hud{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.hud a,.hud span{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;background:var(--win);border:3px solid var(--line);border-radius:22px;color:var(--ink);text-decoration:none;font-weight:700;box-shadow:var(--shadow)}
-.win{background:var(--win);border:3px solid var(--line);border-radius:18px;padding:12px 14px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:6px}
-.win.pick{background:#33297A}
+.hud a,.hud span{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;background:var(--slab);border:3px solid var(--line);border-radius:6px;color:var(--ink);text-decoration:none;font-weight:700;box-shadow:var(--shadow),var(--dbl)}
+/* 窓: 石の板・金の二重線・四隅の飾り */
+.win{position:relative;background:var(--slab);border:3px solid var(--line);border-radius:6px;padding:14px 18px;box-shadow:var(--shadow),var(--dbl);display:flex;flex-direction:column;gap:6px}
+.win::before,.msg::before,.bubble::after,.stage::before{content:"";position:absolute;top:5px;left:5px;width:14px;height:14px;background:var(--corner) center/contain no-repeat;pointer-events:none}
+.win::after,.msg::after{content:"";position:absolute;bottom:5px;right:5px;width:14px;height:14px;background:var(--corner) center/contain no-repeat;transform:rotate(180deg);pointer-events:none}
+.win.pick{background:linear-gradient(#3C3290,#33297A)}
 .win.ok{background:var(--soft)}
 .win.dash{border-style:dashed}
 .win.ng{background:var(--ng);border-style:dashed}
 .note{font-size:14px;color:var(--sub)}
-.big{font-size:22px;font-weight:800;line-height:1.4}
+.big{font-size:22px;font-weight:800;line-height:1.4;font-family:var(--serif)}
 .kv{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
 .kv b{white-space:nowrap}
-.btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:8px 16px;border:3px solid #fff;border-radius:26px;background:var(--main);color:var(--btn-ink);font-weight:800;font-size:17px;text-decoration:none;text-align:center;box-shadow:0 5px 0 rgba(0,0,0,.4)}
-.btn.sub{background:var(--win);color:var(--ink);border-color:var(--line);font-weight:700;font-size:16px;min-height:48px;box-shadow:0 4px 0 rgba(0,0,0,.4)}
+/* 石の小札 */
+.plate{background:var(--stone);border:2px solid var(--gold-dk);border-radius:4px;padding:0 8px}
+/* 区切りの飾り */
+.rule{height:14px;background:
+  linear-gradient(var(--gold-dk),var(--gold-dk)) left center/calc(50% - 14px) 1px no-repeat,
+  linear-gradient(var(--gold-dk),var(--gold-dk)) right center/calc(50% - 14px) 1px no-repeat,
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 14'%3E%3Cpath d='M12 1l6 6-6 6-6-6z' fill='none' stroke='%23FFD86B' stroke-width='1.6'/%3E%3Cpath d='M12 4.5l2.5 2.5-2.5 2.5L9.500 7z' fill='%23FFD86B'/%3E%3C/svg%3E") center/24px 14px no-repeat}
+/* ボタン: 石の板。主ボタンは金の板 */
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:8px 16px;border:3px solid #F3E2A6;border-radius:4px;background:linear-gradient(#FFE79A,var(--main) 50%,#E2B94A);color:var(--btn-ink);font-weight:800;font-size:17px;font-family:var(--serif);letter-spacing:.06em;text-decoration:none;text-align:center;box-shadow:0 5px 0 rgba(0,0,0,.5),inset 0 0 0 2px #B8963E}
+.btn.sub{background:var(--slab);color:var(--ink);border-color:var(--line);font-weight:700;font-size:16px;min-height:48px;box-shadow:0 4px 0 rgba(0,0,0,.5),var(--dbl)}
 .btn.keep{background:#8FE3C8;color:#12302B}
 .btn.drop{background:#FF9DB8;color:#3A1226}
 .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.chip{display:inline-block;padding:2px 10px;border-radius:12px;background:var(--soft);border:2px solid var(--line);font-weight:700;font-size:14px;color:var(--ink)}
+.chip{display:inline-block;padding:2px 10px;border-radius:3px;background:var(--soft);border:2px solid var(--line);outline:1px solid var(--gold-dk);outline-offset:-5px;font-weight:700;font-size:14px;color:var(--ink)}
 .chip.ng{background:var(--ng);border-style:dashed}
 .chip.gold{background:var(--main);color:var(--btn-ink)}
-.stage{display:flex;justify-content:center;align-items:flex-end;gap:8px;padding:14px 10px 8px;border:3px solid var(--line);border-radius:18px;box-shadow:var(--shadow);background:linear-gradient(#2C2570,#4A5FAA 70%,#2F7A78)}
+/* 舞台: 祭壇の場。下に石段、左右に柱 */
+.stage{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:8px;padding:14px 22px 20px;border:3px solid var(--line);border-radius:6px;box-shadow:var(--shadow),var(--dbl);
+  background:
+    linear-gradient(90deg,var(--stone) 0 14px,var(--stone-hi) 14px 16px,transparent 16px calc(100% - 16px),var(--stone-hi) calc(100% - 16px) calc(100% - 14px),var(--stone) calc(100% - 14px)) ,
+    repeating-linear-gradient(180deg,rgba(255,216,107,.18) 0 2px,transparent 2px 6px) left top/14px 100% no-repeat,
+    linear-gradient(180deg,transparent calc(100% - 14px),#3A3480 calc(100% - 14px) calc(100% - 10px),#2A2560 calc(100% - 10px) calc(100% - 5px),#16133A calc(100% - 5px)),
+    linear-gradient(#2C2570,#4A5FAA 70%,#2F7A78)}
 .stage figure{margin:0;flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px}
-.stage figcaption{background:var(--win);border:2px solid var(--line);border-radius:12px;padding:0 10px;font-size:14px;font-weight:700;text-align:center}
+.stage figcaption{background:var(--stone);border:2px solid var(--gold-dk);border-radius:4px;padding:0 10px;font-size:14px;font-weight:700;text-align:center}
 .mon{display:block;width:100%;max-width:130px;height:auto}
 .mon.l{max-width:200px}
 .rays{background:repeating-conic-gradient(from 0deg at 50% 70%,#6C5BC8 0 10deg,#9A86F0 10deg 20deg)}
-.gauge{height:18px;border-radius:9px;background:var(--track);border:3px solid var(--line);overflow:hidden}
+.gauge{height:18px;border-radius:3px;background:var(--track);border:3px solid var(--line);outline:1px solid var(--gold-dk);outline-offset:1px;overflow:hidden}
 .gauge i{display:block;height:100%;background:var(--hp)}
 .gauge.g i{background:#8FE3C8}
 .steps{display:flex;gap:6px}
-.steps i{flex:1;height:14px;border-radius:7px;background:var(--track);border:2px solid var(--line)}
+.steps i{flex:1;height:14px;border-radius:2px;background:var(--track);border:2px solid var(--line)}
 .steps i.f{background:var(--main)}
-.msg{background:var(--msg);color:var(--msg-ink);border:3px solid var(--line);outline:3px solid var(--msg);border-radius:14px;padding:10px 14px;margin:3px}
+.msg{position:relative;background:var(--msg);color:var(--msg-ink);border:3px solid var(--line);outline:3px solid var(--msg);border-radius:4px;padding:12px 18px;margin:3px;box-shadow:inset 0 0 0 3px var(--msg),inset 0 0 0 4px var(--gold-dk)}
 .msg .note{color:#D2CBF5}
-.bubble{position:relative;background:var(--win);border:3px solid var(--line);border-radius:18px;padding:10px 14px;margin-top:8px;box-shadow:var(--shadow)}
+.bubble{position:relative;background:var(--slab);border:3px solid var(--line);border-radius:6px;padding:10px 14px;margin-top:8px;box-shadow:var(--shadow),var(--dbl)}
 .bubble::before{content:"";position:absolute;top:-13px;left:28px;border:10px solid transparent;border-top:0;border-bottom:12px solid var(--line)}
-/* 星の札の盤 */
+.bubble::after{top:5px;left:auto;right:5px}
+/* 石の札の盤: 上辺がアーチ */
 .board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:104px;padding:10px 4px 8px;background:var(--win);border:3px solid var(--line);border-radius:22px 22px 14px 14px;box-shadow:var(--shadow);font-size:13px;font-weight:700;text-align:center;color:var(--ink);text-decoration:none;line-height:1.3}
-.tile::before{content:"★";position:absolute;top:-3px;left:8px;font-size:13px;color:var(--main)}
+.tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:104px;padding:12px 4px 8px;background:var(--slab);border:3px solid var(--line);border-radius:30px 30px 4px 4px / 22px 22px 4px 4px;box-shadow:var(--shadow),var(--dbl);font-size:13px;font-weight:700;text-align:center;color:var(--ink);text-decoration:none;line-height:1.3}
+.tile::before{content:"★";position:absolute;top:-3px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--main);text-shadow:0 0 6px rgba(255,216,107,.8)}
 .tile .dish{width:44px;height:44px}
-.tile.sel{background:#3A3280;outline:4px solid var(--pick)}
+.tile.sel{background:linear-gradient(#4A3FA0,#3A3280);outline:4px solid var(--pick);box-shadow:var(--shadow),var(--dbl),0 0 14px 2px rgba(255,216,107,.7)}
 .tile.out{background:#2A2850;border-style:dashed}
 .tile.out::before{content:"☆"}
 .tile.ng{background:var(--ng);border-style:dashed}
@@ -66,27 +100,29 @@ h2{font-size:17px}
 .tile small{font-size:12px;font-weight:600}
 .dish{display:block;flex:none}
 .party{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
-.slot{display:flex;flex-direction:column;align-items:center;min-height:84px;padding:4px 2px;background:var(--win);border:3px solid var(--line);border-radius:14px;font-size:13px;font-weight:700;text-align:center;line-height:1.3}
+.slot{display:flex;flex-direction:column;align-items:center;min-height:84px;padding:6px 2px 4px;background:var(--slab);border:3px solid var(--line);border-radius:22px 22px 4px 4px / 14px 14px 4px 4px;box-shadow:var(--dbl);font-size:13px;font-weight:700;text-align:center;line-height:1.3}
 .slot img,.slot .ava{width:44px;height:44px;display:block}
-.slot.now{outline:4px solid var(--pick);background:#3A3280}
+.slot.now{outline:4px solid var(--pick);background:linear-gradient(#4A3FA0,#3A3280)}
 .slot small{font-size:12px;font-weight:600}
 .cand{display:grid;grid-template-columns:54px 44px minmax(0,1fr);gap:10px;align-items:center}
-.pt{display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;background:var(--main);color:var(--btn-ink);border:3px solid #fff;font-size:22px;font-weight:900}
+.pt{display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;background:radial-gradient(#FFE79A,var(--main) 60%,#E2B94A);color:var(--btn-ink);border:3px solid #F3E2A6;box-shadow:inset 0 0 0 2px var(--gold-dk);font-size:22px;font-weight:900;font-family:var(--serif)}
 .states{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.states span{min-height:48px;display:flex;align-items:center;justify-content:center;background:var(--win);border:3px solid var(--line);border-radius:14px;font-weight:700;text-align:center}
+.states span{min-height:48px;display:flex;align-items:center;justify-content:center;background:var(--slab);border:3px solid var(--line);border-radius:4px;box-shadow:var(--dbl);font-weight:700;text-align:center}
 .states span:last-child{grid-column:1/-1}
 .states .on{background:var(--soft);outline:3px solid var(--pick)}
 .states .no{background:var(--ng);border-style:dashed}
-.warn{background:#4A3A12;border:3px solid var(--line);border-radius:12px;padding:8px 12px;font-size:14px}
+.warn{background:#4A3A12;border:3px solid var(--line);border-radius:4px;box-shadow:inset 0 0 0 3px #4A3A12,inset 0 0 0 4px var(--gold-dk);padding:8px 12px;font-size:14px}
 .tabs{display:flex;gap:8px}
-.tabs span{flex:1;min-height:44px;display:flex;align-items:center;justify-content:center;background:var(--win);border:3px solid var(--line);border-radius:22px;font-weight:700}
-.tabs .on{background:var(--main);color:var(--btn-ink)}
-.clear{text-align:center;font-size:30px;font-weight:900;letter-spacing:.25em;padding:8px;border:3px solid #fff;border-radius:18px;background:linear-gradient(90deg,#FFD86B,#9FF0D8);color:var(--btn-ink);box-shadow:var(--shadow)}
+.tabs span{flex:1;min-height:44px;display:flex;align-items:center;justify-content:center;background:var(--slab);border:3px solid var(--line);border-radius:14px 14px 4px 4px / 10px 10px 4px 4px;box-shadow:var(--dbl);font-weight:700}
+.tabs .on{background:var(--main);color:var(--btn-ink);box-shadow:inset 0 0 0 2px var(--gold-dk)}
+.clear{text-align:center;font-size:30px;font-weight:900;letter-spacing:.25em;padding:8px;border:3px solid #F3E2A6;border-radius:28px 28px 4px 4px / 16px 16px 4px 4px;background:linear-gradient(90deg,#FFD86B,#9FF0D8);color:var(--btn-ink);box-shadow:var(--shadow),inset 0 0 0 2px var(--gold-dk);font-family:var(--serif)}
 .dex{display:flex;justify-content:space-between;gap:8px;font-weight:800}
 .list{padding-left:1.4em;display:flex;flex-direction:column;gap:4px}
 .hearts{font-size:26px;letter-spacing:.1em;line-height:1.3}
 .ava{border-radius:50%}
 @media (prefers-reduced-motion:no-preference){
   .stage .mon{animation:bob 3.2s ease-in-out infinite}
+  .stage::after{content:"";position:absolute;top:10px;left:2px;width:10px;height:10px;border-radius:50%;background:#FFD86B;box-shadow:0 0 10px 3px rgba(255,216,107,.8);animation:flame 2.4s ease-in-out infinite}
   @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  @keyframes flame{0%,100%{opacity:.55}50%{opacity:1}}
 }
