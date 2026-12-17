@@ -20,7 +20,8 @@ rows=$(awk -F'|' '/^\|/ {
     print h "\t" v "\t" r
 }' "$map")
 fids=$(grep -oE '^### F-[0-9]{2}' .ai/mvp.md | sed 's/^### //')
-grep -E '^#{2,3} ' .ai/brief.md | sed -E 's/^#{2,3} //' | while IFS= read -r h; do
+printf '%s\n' "$rows" | awk -F'\t' '$1 ~ /^#/' | grep -q . && { echo "brief-map: 1 列目に # の記号がある" >&2; exit 1; }
+grep -E '^#{2,4} ' .ai/brief.md | sed -E 's/^#{2,4} //' | while IFS= read -r h; do
     n=$(printf '%s\n' "$rows" | awk -F'\t' -v h="$h" '$1 == h' | wc -l | tr -d ' ')
     [ "$n" -eq 1 ] || { echo "brief-map: 見出し「$h」の行が $n 行" >&2; exit 1; }
 done
@@ -34,7 +35,7 @@ done
 for f in $fids; do
     printf '%s\n' "$rows" | awk -F'\t' -v f="$f" '$2 == f' | grep -q . || { echo "brief-map: $f が 2 列目にない" >&2; exit 1; }
 done
-for p in .ai/brief-map.md .ai/tickets/MES-008-brief-map.md; do
+for p in .ai/brief-map.md .ai/tickets/MES-008-brief-map.md .ai/tickets/MES-026-brief-map-subsections.md; do
     grep -qF "\`$p\`" .ai/INDEX.md || { echo "INDEX に $p の行がない" >&2; exit 1; }
 done
 echo "check: ok"
