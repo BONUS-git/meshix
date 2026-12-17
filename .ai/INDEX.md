@@ -59,3 +59,4 @@
 | 画像の依頼: 部品・金のメダル（MES-023） | - | `.ai/tickets/MES-023.md` |
 | デザインの修正: 名札の板の倍率と文字の重なり（MES-024。指摘 C-002） | - | `.ai/tickets/MES-024.md` |
 | デザインの修正: 卵の段階の舞台の背景の線（MES-025。指摘 C-002） | - | `.ai/tickets/MES-025.md` |
+| 指摘の対応: brief-map にブリーフの小見出しの行を足す（MES-026） | - | `.ai/tickets/MES-026-brief-map-subsections.md` |
