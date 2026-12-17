@@ -8,7 +8,7 @@
 | MVP の定義（中心の体験・M1 の機能） | - | `.ai/mvp.md` |
 | ブリーフの節ごとの対応（F-01〜F-07 か入れないと理由） | - | `.ai/brief-map.md` |
 | 決めきれないこと・マスターへの問い | - | `.ai/open-questions.md` |
-| 持ち越し（M1 のあとに向かう答え G-001〜003） | - | `.ai/gaps.md` |
+| 持ち越し（G-001〜008。M1 のあとに向かう答えと M1 の中の残り） | - | `.ai/gaps.md` |
 | ADR の書き方 | - | `.ai/adr/README.md` |
 | ADR-0001 アレルギーの制限の持ち方（OQ-001） | - | `.ai/adr/0001-アレルギーは好みと別に持ち推測で解除しない.md` |
 | ADR-0002 1 人のときの相棒の手番（OQ-005） | - | `.ai/adr/0002-1人のときは相棒を相手に協力して決める.md` |
@@ -62,3 +62,4 @@
 | デザインの修正: 名札の板の倍率と文字の重なり（MES-024。指摘 C-002） | - | `.ai/tickets/MES-024.md` |
 | デザインの修正: 卵の段階の舞台の背景の線（MES-025。指摘 C-002） | - | `.ai/tickets/MES-025.md` |
 | 指摘の対応: brief-map にブリーフの小見出しの行を足す（MES-026） | - | `.ai/tickets/MES-026-brief-map-subsections.md` |
+| 指摘の対応: brief-map の見出しの対応を漏れなくし、mvp.md に合わせる（MES-027） | - | `.ai/tickets/MES-027-brief-map-align.md` |
