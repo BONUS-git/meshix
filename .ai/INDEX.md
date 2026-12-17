@@ -7,6 +7,11 @@
 | `.ai/` の文書の置き場と役割 | - | `.ai/README.md` |
 | MVP の定義（中心の体験・M1 の機能） | - | `.ai/mvp.md` |
 | 決めきれないこと・マスターへの問い | - | `.ai/open-questions.md` |
+| 持ち越し（M1 のあとに向かう答え G-001〜003） | - | `.ai/gaps.md` |
+| ADR の書き方 | - | `.ai/adr/README.md` |
+| ADR-0001 アレルギーの制限の持ち方（OQ-001） | - | `.ai/adr/0001-アレルギーは好みと別に持ち推測で解除しない.md` |
+| ADR-0002 1 人のときの相棒の手番（OQ-005） | - | `.ai/adr/0002-1人のときは相棒を相手に協力して決める.md` |
+| ADR-0003 レシピの同梱と利用条件（OQ-007） | - | `.ai/adr/0003-レシピは利用条件の合う外部データを同梱する.md` |
 | 画面のデザインの案の意図・違い・選んでもらう点 | - | `.ai/design/notes.md` |
 | 案 A ひだまり: 共通の CSS | - | `.ai/design/mock/a-hidamari/style.css` |
 | 案 A ひだまり: 背景の仮の枠（画像の依頼 MES-001） | - | `.ai/design/mock/a-hidamari/bg.svg` |
