@@ -7,9 +7,9 @@
   --terra:#A84E30; --terra-hi:#E79A7B;
   --btn-ink:#4A3410;
   --metal:linear-gradient(180deg,#F8E7A8 0,#E2BE62 45%,#C9A04A 55%,#E6C877 100%);
-  /* 大理石の面: マスターが生成した画像（MES-016）を縦横比を保ち 512px のタイルで並べる。--marble-tex は .stage の壁が使う */
+  /* 大理石の面: マスターが生成した画像（MES-016）の中央を 1400px で切り出す。外周の金の枠と唐草は中心から ±495px より外にあり、幅 480px の本体では出ない。--marble-tex は .stage の壁が使う */
   --marble-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.008 0.03' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .56 0 0 0 0 .46 0 0 0 0 .32 6 0 0 0 -3.1'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)' opacity='.45'/%3E%3C/svg%3E");
-  --marble-face:url("../master-images/20261217-8fc7ce23-01.png") 0 0/512px 512px repeat,var(--marble);
+  --marble-face:url("../master-images/20261217-8fc7ce23-01.png") center/1400px 1400px no-repeat,var(--marble);
   /* 左上からの光: 上の縁に白い光、下に影、外に柔らかい影 */
   --lift:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -2px 0 rgba(143,107,38,.18),2px 4px 10px rgba(80,55,20,.28),0 1px 2px rgba(80,55,20,.3);
   /* 金の細い二重線 */
@@ -59,7 +59,7 @@ p,ul,ol{margin:0}
 a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .w48{width:48%}.w60{width:60%}
 .self-start{align-self:flex-start}
-.small{font-size:13px}
+.small{font-size:15px}
 /* 敵の舞台（battle.html） */
 .stage.enemy{align-items:center;gap:12px;padding:12px 32px}
 .stage.enemy .info{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:4px}
@@ -67,23 +67,23 @@ a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .mon.sm{max-width:120px}
 h1,h2{margin:0;line-height:1.35;font-family:var(--serif)}
 /* 見出し: 上に破風、金茶の明朝で字間を広く */
-h1{position:relative;margin-top:40px;font-size:22px;color:var(--gold-ink);border-radius:8px;padding:12px 16px 8px;text-align:center;letter-spacing:.12em}
+h1{position:relative;margin-top:40px;font-size:22px;color:var(--gold-ink);border-radius:8px;padding:12px 16px 8px;text-align:center;letter-spacing:.08em}
 h1::before{content:"";position:absolute;top:-34px;left:12%;right:12%;height:40px;background:var(--ped) 0 0/100% 100% no-repeat;pointer-events:none}
-.app>h2{align-self:flex-start;font-size:17px;color:var(--gold-ink);border-radius:18px 18px 6px 6px / 12px 12px 6px 6px;padding:4px 16px;letter-spacing:.1em}
+.app>h2{align-self:flex-start;font-size:18px;color:var(--gold-ink);border-radius:18px 18px 6px 6px / 12px 12px 6px 6px;padding:4px 16px;letter-spacing:.06em}
 /* ロゴ: 神殿のアイコンと左右の月桂樹、上下に金の二重線 */
 .logo{font-size:34px;letter-spacing:.16em;padding:14px 28px 10px}
 .logo::before{position:static;display:block;height:28px;margin-bottom:4px;
   background:var(--temple) center/30px 22px no-repeat,var(--laurel-l) calc(50% - 58px) center/22px 28px no-repeat,var(--laurel-r) calc(50% + 58px) center/22px 28px no-repeat}
 .logo::after{content:"";display:block;height:5px;margin-top:8px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold-dk)}
-h2{font-size:17px}
+h2{font-size:18px}
 .hud{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .hud a,.hud span{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:8px;text-decoration:none;font-weight:700}
 /* 窓: 大理石の板・金の二重線・四隅の唐草 */
-.win{position:relative;border-radius:8px;padding:16px 20px;display:flex;flex-direction:column;gap:8px}
+.win{position:relative;border-radius:8px;padding:20px 28px;display:flex;flex-direction:column;gap:8px}
 .win.pick,.win.ok{background:linear-gradient(rgba(30,110,115,.14),rgba(30,110,115,.14)),var(--marble-face)}
 .win.dash{border-style:dashed}
 .win.ng{background:linear-gradient(rgba(168,78,48,.14),rgba(168,78,48,.14)),var(--marble-face);border-style:dashed}
-.note{font-size:14px;color:var(--sub)}
+.note{font-size:15px;color:var(--sub)}
 .big{font-size:22px;font-weight:800;line-height:1.4;font-family:var(--serif)}
 .kv{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
 .kv b{white-space:nowrap}
@@ -98,24 +98,23 @@ h2{font-size:17px}
 .btn:active,.tabs .on:active{transform:translateY(1px)}
 /* 主ボタンの金の板: マスターが生成した画像（MES-020）を 9 分割で伸ばす。上下 40px・左右 220px が飾り（両端の宝石は約 215px あり、チケットの 120px より広い）、中央は無地の金。
    高さ 52px に合わせて約 0.22 倍（9px 48px）。周りは透過なので影は drop-shadow [assumed] */
-.btn{position:relative;display:flex;align-items:center;justify-content:center;min-height:52px;padding:8px 52px;border:1px solid transparent;background:none;color:var(--btn-ink);text-shadow:0 1px 0 rgba(255,255,255,.7),0 -1px 0 rgba(74,52,16,.25);font-weight:800;font-size:17px;font-family:var(--serif);letter-spacing:.1em;text-decoration:none;text-align:center;
+.btn{position:relative;display:flex;align-items:center;justify-content:center;min-height:52px;padding:8px 52px;border:1px solid transparent;background:none;color:var(--btn-ink);text-shadow:0 1px 0 rgba(255,255,255,.7),0 -1px 0 rgba(74,52,16,.25);font-weight:800;font-size:18px;font-family:var(--serif);letter-spacing:.04em;text-decoration:none;text-align:center;
   border-image:url("../master-images/20261217-1fc6a550-01.png") 40 220 fill/9px 48px/0 stretch;
   box-shadow:none;filter:drop-shadow(0 3px 3px rgba(60,40,10,.35))}
-.btn.sub,.btn.keep{border-image:none;filter:none;padding:8px 16px;border-radius:8px}
-.btn.drop{padding:8px 16px}
+.btn.sub{border-image:none;filter:none;padding:8px 16px;border-radius:8px}
 .btn.sub{background:var(--marble-face);color:var(--ink);border:2px solid var(--gold);font-weight:700;font-size:16px;min-height:48px;text-shadow:0 1px 0 #fff;box-shadow:var(--lift),var(--frame)}
 /* 「残す」の板: マスターが生成した画像（MES-021）を 9 分割で伸ばす。.btn.drop と同じ形。周りは透過なので影は drop-shadow [assumed] */
-.btn.keep{background:none;color:#fff;border:1px solid transparent;
+.btn.keep{background:none;color:#fff;border:1px solid transparent;padding:8px 64px;font-size:18px;
   border-image:url("../master-images/20261217-1b23dca3-01.png") 40 230 fill/12px 69px/0 stretch;
   box-shadow:none;filter:drop-shadow(0 3px 3px rgba(15,60,60,.35));
   text-shadow:0 1px 2px rgba(0,0,0,.55)}
 /* 「外す」の板: マスターが生成した画像（MES-022）を 9 分割で伸ばす。上下 40px・左右 230px が飾りと縁、中央は無地で伸ばす。周りは透過なので影は drop-shadow [assumed] */
-.btn.drop{background:none;color:#fff;border:1px solid transparent;
+.btn.drop{background:none;color:#fff;border:1px solid transparent;padding:8px 64px;font-size:18px;
   border-image:url("../master-images/20261217-8e1977a4-01.png") 40 230 fill/12px 69px/0 stretch;
   box-shadow:none;filter:drop-shadow(0 3px 3px rgba(90,40,20,.35));
   text-shadow:0 1px 2px rgba(0,0,0,.55)}
 .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.chip{display:inline-block;padding:4px 12px;border-radius:6px;font-weight:700;font-size:14px;box-shadow:var(--lift)}
+.chip{display:inline-block;padding:4px 12px;border-radius:6px;font-weight:700;font-size:15px;box-shadow:var(--lift)}
 .chip:not(.ng):not(.gold){background:linear-gradient(rgba(30,110,115,.14),rgba(30,110,115,.14)),var(--marble-face)}
 .chip.ng{background:linear-gradient(rgba(168,78,48,.14),rgba(168,78,48,.14)),var(--marble-face);border-style:dashed}
 /* 金の札: 主ボタンと同じ画像（MES-020）。高さ約 30px に合わせて約 0.125 倍 [assumed] */
@@ -134,7 +133,7 @@ h2{font-size:17px}
   background:var(--pillars),var(--wall),var(--marble-tex)}
 .stage::before{content:"";position:absolute;top:-44px;left:-2px;right:-2px;height:48px;background:var(--ped) 0 0/100% 100% no-repeat;pointer-events:none}
 .stage figure{margin:0;flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:4px}
-.stage figcaption{border-radius:6px;padding:0 10px;font-size:14px;font-weight:700;text-align:center;box-shadow:var(--lift)}
+.stage figcaption{border-radius:6px;padding:0 10px;font-size:15px;font-weight:700;text-align:center;box-shadow:var(--lift)}
 .mon{display:block;width:100%;max-width:130px;height:auto;filter:drop-shadow(0 4px 3px rgba(80,55,20,.35))}
 .mon.l{max-width:200px}
 /* 放射: 象牙色と淡い金 */
@@ -152,13 +151,13 @@ h2{font-size:17px}
 .steps i{flex:1;height:14px;border-radius:2px;border:1px solid var(--gold-dk);
   background:linear-gradient(90deg,rgba(255,255,255,.55) 1px,transparent 1px) 0 0/5px 5px,linear-gradient(rgba(255,255,255,.55) 1px,transparent 1px) 0 0/5px 5px,var(--marble-lo)}
 .steps i.f{background:linear-gradient(90deg,rgba(255,255,255,.4) 1px,transparent 1px) 0 0/5px 5px,linear-gradient(rgba(255,255,255,.4) 1px,transparent 1px) 0 0/5px 5px,var(--teal);border-color:#0F4A4E}
-.msg{position:relative;border-radius:8px;padding:12px 20px;margin:0}
+.msg{position:relative;border-radius:8px;padding:20px 28px;margin:0}
 .msg .note{color:var(--sub)}
-.bubble{position:relative;border-radius:10px;padding:12px 16px;margin-top:12px}
+.bubble{position:relative;border-radius:10px;padding:20px 28px;margin-top:12px}
 .bubble::before{content:"";position:absolute;top:-12px;left:28px;border:10px solid transparent;border-top:0;border-bottom:12px solid var(--gold)}
 /* 盤: 上辺に破風のある大理石の札。段の間は 14px 以上 */
 .board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 8px;padding-top:8px}
-.tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:104px;padding:16px 4px 8px;border-radius:26px 26px 6px 6px / 20px 20px 6px 6px;font-size:13px;font-weight:700;text-align:center;text-decoration:none;line-height:1.3}
+.tile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:116px;padding:24px 12px 16px;border-radius:26px 26px 6px 6px / 20px 20px 6px 6px;font-size:15px;font-weight:700;text-align:center;text-decoration:none;line-height:1.3}
 .tile::before{content:"";position:absolute;top:-14px;left:50%;transform:translateX(-50%);width:48px;height:16px;background:var(--ped) 0 0/100% 100% no-repeat;font-size:13px;line-height:10px;color:var(--gold-dk)}
 .tile .dish{width:44px;height:44px}
 .tile.sel{background:linear-gradient(rgba(30,110,115,.16),rgba(30,110,115,.16)),var(--marble-face);border-color:var(--gold-dk);outline:3px solid var(--teal);box-shadow:var(--lift),0 0 14px 3px rgba(30,110,115,.45)}
@@ -167,19 +166,19 @@ h2{font-size:17px}
 .tile.ng{background:linear-gradient(rgba(168,78,48,.16),rgba(168,78,48,.16)),var(--marble-face);border-style:dashed}
 .tile.ng::before{content:"⊘";background:none;top:-12px;width:auto;height:auto;line-height:1;font-size:16px;color:var(--terra);font-weight:900}
 .tile.empty{border-style:dotted;box-shadow:none;background:var(--marble-lo)}
-.tile small{font-size:12px;font-weight:600}
+.tile small{font-size:13px;font-weight:600}
 /* 料理の皿: 円の内側の縁に金の環（closest-side で半径を円に合わせる）と陶器の影 */
 .dish{display:block;flex:none;border-radius:50%;
   background:radial-gradient(circle closest-side,transparent 0 80%,var(--gold-hi) 82% 86%,var(--gold) 87% 93%,var(--gold-dk) 94% 100%);
   filter:drop-shadow(0 3px 2px rgba(80,55,20,.3)) drop-shadow(0 -1px 0 rgba(255,255,255,.6))}
 .party{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 /* 柱の壁龕: 奥に向かう陰・下に台座の線 */
-.slot{display:flex;flex-direction:column;align-items:center;min-height:84px;padding:8px 4px 4px;border-radius:22px 22px 4px 4px / 14px 14px 4px 4px;font-size:13px;font-weight:700;text-align:center;line-height:1.3;
+.slot{display:flex;flex-direction:column;align-items:center;min-height:84px;padding:8px 4px 4px;border-radius:22px 22px 4px 4px / 14px 14px 4px 4px;font-size:14px;font-weight:700;text-align:center;line-height:1.3;
   border-bottom:6px double var(--gold-dk);
   background:radial-gradient(ellipse at 50% 0,rgba(80,55,20,.22),rgba(80,55,20,0) 70%),linear-gradient(180deg,rgba(80,55,20,.18),rgba(80,55,20,0) 45%),var(--marble-face);box-shadow:inset 0 3px 8px rgba(80,55,20,.3),inset 3px 0 5px -2px rgba(80,55,20,.2),0 1px 0 #fff}
 .slot img,.slot .ava{width:44px;height:44px;display:block}
 .slot.now{outline:3px solid var(--teal);background:linear-gradient(rgba(30,110,115,.18),rgba(30,110,115,.18)),var(--marble-face)}
-.slot small{font-size:12px;font-weight:600}
+.slot small{font-size:13px;font-weight:600}
 .cand{display:grid;grid-template-columns:56px 44px minmax(0,1fr);gap:12px;align-items:center}
 /* 金のメダル（MES-023 の画像）。数字は CSS で重ねる */
 .pt{position:relative;display:flex;align-items:center;justify-content:center;width:54px;height:54px;background:url("../master-images/20261217-74313e84-01.png") center/116% 116% no-repeat;color:var(--btn-ink);filter:drop-shadow(1px 3px 3px rgba(80,55,20,.35));text-shadow:0 1px 0 rgba(255,255,255,.75),0 0 2px rgba(255,243,196,.9);font-size:17px;font-weight:900;letter-spacing:-.02em;font-family:var(--serif)}
@@ -188,7 +187,7 @@ h2{font-size:17px}
 .states span:last-child{grid-column:1/-1}
 .states .on{background:linear-gradient(rgba(30,110,115,.16),rgba(30,110,115,.16)),var(--marble-face);outline:3px solid var(--teal)}
 .states .no{background:linear-gradient(rgba(168,78,48,.16),rgba(168,78,48,.16)),var(--marble-face);border-style:dashed}
-.warn{border-radius:6px;background:linear-gradient(rgba(214,160,40,.22),rgba(214,160,40,.22)),var(--marble-face);padding:8px 12px;font-size:14px}
+.warn{border-radius:6px;background:linear-gradient(rgba(214,160,40,.22),rgba(214,160,40,.22)),var(--marble-face);padding:8px 12px;font-size:15px}
 .tabs{display:flex;gap:8px}
 .tabs span{flex:1;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:14px 14px 4px 4px / 10px 10px 4px 4px;font-weight:700}
 /* 選択中のタブ: 主ボタンと同じ画像（MES-020）。高さ 44px に合わせて約 0.18 倍 [assumed] */
