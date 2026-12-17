@@ -169,11 +169,8 @@ h2{font-size:17px}
 .slot.now{outline:3px solid var(--teal);background:linear-gradient(rgba(30,110,115,.18),rgba(30,110,115,.18)),var(--marble-face)}
 .slot small{font-size:12px;font-weight:600}
 .cand{display:grid;grid-template-columns:56px 44px minmax(0,1fr);gap:12px;align-items:center}
-/* 金のメダル: 縁に刻み（::before の環）。数字は CSS で重ねる */
-.pt::before{content:"";position:absolute;inset:3px;border-radius:50%;z-index:-1;
-  background:repeating-conic-gradient(rgba(143,107,38,.6) 0 3deg,transparent 3deg 12deg);
-  -webkit-mask:radial-gradient(circle,transparent 0 62%,#000 64%);mask:radial-gradient(circle,transparent 0 62%,#000 64%)}
-.pt{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFF3C4,#E2BE62 55%,#B8892F);color:var(--btn-ink);border:2px solid var(--gold-dk);box-shadow:inset 0 0 0 3px rgba(255,255,255,.35),inset 0 -2px 3px rgba(143,107,38,.5),2px 4px 8px rgba(80,55,20,.35);text-shadow:0 1px 0 rgba(255,255,255,.7);font-size:22px;font-weight:900;font-family:var(--serif)}
+/* 金のメダル（MES-023 の画像）。数字は CSS で重ねる */
+.pt{position:relative;display:flex;align-items:center;justify-content:center;width:54px;height:54px;background:url("../master-images/20261217-74313e84-01.png") center/116% 116% no-repeat;color:var(--btn-ink);filter:drop-shadow(1px 3px 3px rgba(80,55,20,.35));text-shadow:0 1px 0 rgba(255,255,255,.75),0 0 2px rgba(255,243,196,.9);font-size:17px;font-weight:900;letter-spacing:-.02em;font-family:var(--serif)}
 .states{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .states span{min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:6px;font-weight:700;text-align:center}
 .states span:last-child{grid-column:1/-1}
