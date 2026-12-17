@@ -10,4 +10,31 @@ for f in .ai/*.md .ai/adr/*.md .ai/reviews/*.md; do
     [ -e "$f" ] || continue
     test -s "$f" || { echo "空の文書: $f" >&2; exit 1; }
 done
+# ブリーフの見出しと brief-map の対応（MES-008）
+map=.ai/brief-map.md
+test -s "$map" || { echo "brief-map がない: $map" >&2; exit 1; }
+rows=$(awk -F'|' '/^\|/ {
+    h=$2; v=$3; r=$4
+    gsub(/^[ ]+|[ ]+$/, "", h); gsub(/^[ ]+|[ ]+$/, "", v); gsub(/^[ ]+|[ ]+$/, "", r)
+    if (h == "ブリーフの見出し" || h ~ /^-+$/) next
+    print h "\t" v "\t" r
+}' "$map")
+fids=$(grep -oE '^### F-[0-9]{2}' .ai/mvp.md | sed 's/^### //')
+grep -E '^#{2,3} ' .ai/brief.md | sed -E 's/^#{2,3} //' | while IFS= read -r h; do
+    n=$(printf '%s\n' "$rows" | awk -F'\t' -v h="$h" '$1 == h' | wc -l | tr -d ' ')
+    [ "$n" -eq 1 ] || { echo "brief-map: 見出し「$h」の行が $n 行" >&2; exit 1; }
+done
+printf '%s\n' "$rows" | while IFS="$(printf '\t')" read -r h v r; do
+    if [ "$v" = "入れない" ]; then
+        [ -n "$r" ] || { echo "brief-map: 「$h」の入れない理由が空" >&2; exit 1; }
+    else
+        printf '%s\n' "$fids" | grep -qx -- "$v" || { echo "brief-map: 「$h」の 2 列目「$v」が mvp.md にない" >&2; exit 1; }
+    fi
+done
+for f in $fids; do
+    printf '%s\n' "$rows" | awk -F'\t' -v f="$f" '$2 == f' | grep -q . || { echo "brief-map: $f が 2 列目にない" >&2; exit 1; }
+done
+for p in .ai/brief-map.md .ai/tickets/MES-008-brief-map.md; do
+    grep -qF "\`$p\`" .ai/INDEX.md || { echo "INDEX に $p の行がない" >&2; exit 1; }
+done
 echo "check: ok"

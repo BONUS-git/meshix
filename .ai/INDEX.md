@@ -6,6 +6,7 @@
 |---|---|---|
 | `.ai/` の文書の置き場と役割 | - | `.ai/README.md` |
 | MVP の定義（中心の体験・M1 の機能） | - | `.ai/mvp.md` |
+| ブリーフの節ごとの対応（F-01〜F-07 か入れないと理由） | - | `.ai/brief-map.md` |
 | 決めきれないこと・マスターへの問い | - | `.ai/open-questions.md` |
 | 持ち越し（M1 のあとに向かう答え G-001〜003） | - | `.ai/gaps.md` |
 | ADR の書き方 | - | `.ai/adr/README.md` |
@@ -41,3 +42,4 @@
 | 画像の依頼: 相棒ミズチャ（MES-005） | - | `.ai/tickets/MES-005.md` |
 | 画像の依頼: 卵・段階 3/5（MES-006） | - | `.ai/tickets/MES-006.md` |
 | 画像の依頼のプロンプトをアニメ調に書き直す（MES-007。指摘 C-001） | - | `.ai/tickets/MES-007.md` |
+| 設計の文書: ブリーフの節ごとの対応を書く（MES-008） | - | `.ai/tickets/MES-008-brief-map.md` |
