@@ -9,10 +9,10 @@
 | 決めきれないこと・マスターへの問い | - | `.ai/open-questions.md` |
 | 画面のデザインの案の意図・違い・選んでもらう点 | - | `.ai/design/notes.md` |
 | 案 A ひだまり: 共通の CSS | - | `.ai/design/mock/a-hidamari/style.css` |
-| 案 A ひだまり: 背景の絵 | - | `.ai/design/mock/a-hidamari/bg.svg` |
-| 案 A ひだまり: ポムルの絵 | - | `.ai/design/mock/a-hidamari/pomuru.svg` |
-| 案 A ひだまり: ミズチャの絵 | - | `.ai/design/mock/a-hidamari/mizucha.svg` |
-| 案 A ひだまり: 卵の絵 | - | `.ai/design/mock/a-hidamari/egg.svg` |
+| 案 A ひだまり: 背景の仮の枠（画像の依頼 MES-001） | - | `.ai/design/mock/a-hidamari/bg.svg` |
+| 案 A ひだまり: ポムルの仮の枠（画像の依頼 MES-004） | - | `.ai/design/mock/a-hidamari/pomuru.svg` |
+| 案 A ひだまり: ミズチャの仮の枠（画像の依頼 MES-005） | - | `.ai/design/mock/a-hidamari/mizucha.svg` |
+| 案 A ひだまり: 卵の仮の枠（画像の依頼 MES-006） | - | `.ai/design/mock/a-hidamari/egg.svg` |
 | 案 A ひだまり: キメラレズの絵 | - | `.ai/design/mock/a-hidamari/kimerarezu.svg` |
 | 案 A ひだまり: タイトル | - | `.ai/design/mock/a-hidamari/index.html` |
 | 案 A ひだまり: 2 人の登録（F-01） | - | `.ai/design/mock/a-hidamari/register.html` |
@@ -23,10 +23,10 @@
 | 案 A ひだまり: 決定とレシピ（F-06） | - | `.ai/design/mock/a-hidamari/recipe.html` |
 | 案 A ひだまり: 相棒（F-07） | - | `.ai/design/mock/a-hidamari/partner.html` |
 | 案 B ゆうぐれ: 共通の CSS | - | `.ai/design/mock/b-yuugure/style.css` |
-| 案 B ゆうぐれ: 背景の絵 | - | `.ai/design/mock/b-yuugure/bg.svg` |
-| 案 B ゆうぐれ: ポムルの絵 | - | `.ai/design/mock/b-yuugure/pomuru.svg` |
-| 案 B ゆうぐれ: ミズチャの絵 | - | `.ai/design/mock/b-yuugure/mizucha.svg` |
-| 案 B ゆうぐれ: 卵の絵 | - | `.ai/design/mock/b-yuugure/egg.svg` |
+| 案 B ゆうぐれ: 背景の仮の枠（画像の依頼 MES-002） | - | `.ai/design/mock/b-yuugure/bg.svg` |
+| 案 B ゆうぐれ: ポムルの仮の枠（画像の依頼 MES-004） | - | `.ai/design/mock/b-yuugure/pomuru.svg` |
+| 案 B ゆうぐれ: ミズチャの仮の枠（画像の依頼 MES-005） | - | `.ai/design/mock/b-yuugure/mizucha.svg` |
+| 案 B ゆうぐれ: 卵の仮の枠（画像の依頼 MES-006） | - | `.ai/design/mock/b-yuugure/egg.svg` |
 | 案 B ゆうぐれ: キメラレズの絵 | - | `.ai/design/mock/b-yuugure/kimerarezu.svg` |
 | 案 B ゆうぐれ: タイトル | - | `.ai/design/mock/b-yuugure/index.html` |
 | 案 B ゆうぐれ: 2 人の登録（F-01） | - | `.ai/design/mock/b-yuugure/register.html` |
@@ -37,10 +37,10 @@
 | 案 B ゆうぐれ: 決定とレシピ（F-06） | - | `.ai/design/mock/b-yuugure/recipe.html` |
 | 案 B ゆうぐれ: 相棒（F-07） | - | `.ai/design/mock/b-yuugure/partner.html` |
 | 案 C ほしあかり: 共通の CSS | - | `.ai/design/mock/c-hoshiakari/style.css` |
-| 案 C ほしあかり: 背景の絵 | - | `.ai/design/mock/c-hoshiakari/bg.svg` |
-| 案 C ほしあかり: ポムルの絵 | - | `.ai/design/mock/c-hoshiakari/pomuru.svg` |
-| 案 C ほしあかり: ミズチャの絵 | - | `.ai/design/mock/c-hoshiakari/mizucha.svg` |
-| 案 C ほしあかり: 卵の絵 | - | `.ai/design/mock/c-hoshiakari/egg.svg` |
+| 案 C ほしあかり: 背景の仮の枠（画像の依頼 MES-003） | - | `.ai/design/mock/c-hoshiakari/bg.svg` |
+| 案 C ほしあかり: ポムルの仮の枠（画像の依頼 MES-004） | - | `.ai/design/mock/c-hoshiakari/pomuru.svg` |
+| 案 C ほしあかり: ミズチャの仮の枠（画像の依頼 MES-005） | - | `.ai/design/mock/c-hoshiakari/mizucha.svg` |
+| 案 C ほしあかり: 卵の仮の枠（画像の依頼 MES-006） | - | `.ai/design/mock/c-hoshiakari/egg.svg` |
 | 案 C ほしあかり: キメラレズの絵 | - | `.ai/design/mock/c-hoshiakari/kimerarezu.svg` |
 | 案 C ほしあかり: タイトル | - | `.ai/design/mock/c-hoshiakari/index.html` |
 | 案 C ほしあかり: 2 人の登録（F-01） | - | `.ai/design/mock/c-hoshiakari/register.html` |
@@ -50,3 +50,9 @@
 | 案 C ほしあかり: 協力の絞り込み（F-05） | - | `.ai/design/mock/c-hoshiakari/battle.html` |
 | 案 C ほしあかり: 決定とレシピ（F-06） | - | `.ai/design/mock/c-hoshiakari/recipe.html` |
 | 案 C ほしあかり: 相棒（F-07） | - | `.ai/design/mock/c-hoshiakari/partner.html` |
+| 画像の依頼: 案 A の背景（MES-001） | - | `.ai/tickets/MES-001.md` |
+| 画像の依頼: 案 B の背景（MES-002） | - | `.ai/tickets/MES-002.md` |
+| 画像の依頼: 案 C の背景（MES-003） | - | `.ai/tickets/MES-003.md` |
+| 画像の依頼: 相棒ポムル（MES-004） | - | `.ai/tickets/MES-004.md` |
+| 画像の依頼: 相棒ミズチャ（MES-005） | - | `.ai/tickets/MES-005.md` |
+| 画像の依頼: 卵・段階 3/5（MES-006） | - | `.ai/tickets/MES-006.md` |
