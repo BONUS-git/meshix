@@ -6,6 +6,7 @@
 |---|---|---|
 | `.ai/` の文書の置き場と役割 | - | `.ai/README.md` |
 | MVP の定義（中心の体験・M1 の機能） | - | `.ai/mvp.md` |
+| M1 のアクター（利用者・協力する相手・相棒）とユースケース（F-01〜F-07） | `.ai/diagrams/usecase.md` | `.ai/mvp.md` §1・§2 |
 | ブリーフの節ごとの対応（F-01〜F-07 か入れないと理由） | - | `.ai/brief-map.md` |
 | 決めきれないこと・マスターへの問い | - | `.ai/open-questions.md` |
 | 持ち越し（G-001〜008。M1 のあとに向かう答えと M1 の中の残り） | - | `.ai/gaps.md` |
@@ -63,3 +64,4 @@
 | デザインの修正: 卵の段階の舞台の背景の線（MES-025。指摘 C-002） | - | `.ai/tickets/MES-025.md` |
 | 指摘の対応: brief-map にブリーフの小見出しの行を足す（MES-026） | - | `.ai/tickets/MES-026-brief-map-subsections.md` |
 | 指摘の対応: brief-map の見出しの対応を漏れなくし、mvp.md に合わせる（MES-027） | - | `.ai/tickets/MES-027-brief-map-align.md` |
+| 地図と図: Mermaid のユースケース図を書く（MES-029） | - | `.ai/tickets/MES-029-usecase-diagram.md` |
