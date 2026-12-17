@@ -19,7 +19,7 @@
 | 案 A ひだまり: ポムルの仮の枠（画像の依頼 MES-004） | - | `.ai/design/mock/a-hidamari/pomuru.svg` |
 | 3 案共通: ポムルの画像（画像の依頼 MES-004。マスターが生成） | - | `.ai/design/mock/master-images/20261217-c6226d6b-01.png` |
 | 案 A ひだまり: ミズチャの仮の枠（画像の依頼 MES-005） | - | `.ai/design/mock/a-hidamari/mizucha.svg` |
-| 3 案共通: ミズチャの画像（画像の依頼 MES-005。マスターが生成） | - | `.ai/design/mock/master-images/20261217-4e24a567-01.png` |
+| 3 案共通: ミズチャの画像（画像の依頼 MES-005。マスターが生成） | - | `.ai/design/mock/master-images/20261217-4dccf346-01.png` |
 | 案 A ひだまり: 卵の仮の枠（画像の依頼 MES-006） | - | `.ai/design/mock/a-hidamari/egg.svg` |
 | 案 A ひだまり: 卵の画像（画像の依頼 MES-006。マスターが生成。3 案共通） | - | `.ai/design/mock/master-images/20261217-bfacb48a-01.png` |
 | 案 A ひだまり: キメラレズの絵 | - | `.ai/design/mock/a-hidamari/kimerarezu.svg` |
