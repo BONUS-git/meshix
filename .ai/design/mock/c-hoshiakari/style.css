@@ -110,19 +110,13 @@ h2{font-size:17px}
 .chip:not(.ng):not(.gold){background:linear-gradient(rgba(30,110,115,.14),rgba(30,110,115,.14)),var(--marble-face)}
 .chip.ng{background:linear-gradient(rgba(168,78,48,.14),rgba(168,78,48,.14)),var(--marble-face);border-style:dashed}
 .chip.gold{background:var(--metal);color:var(--btn-ink);border-color:var(--gold-dk)}
-/* 舞台: 上に破風、左右に柱頭のある柱、下に大理石の石段。左上から光 */
+/* 舞台: 上に破風、左右に柱（MES-019 の画像）、下に大理石の石段。左上から光 */
 .stage{--wall:linear-gradient(145deg,var(--marble-hi),var(--marble) 55%,var(--marble-lo));
-  /* 柱: 2 段の柱頭（上 26px・下 22px）・縦の溝のある柱身（18px）・礎石 */
-  --shaft:repeating-linear-gradient(90deg,rgba(80,55,20,.22) 0 1px,transparent 1px 4px),linear-gradient(90deg,#CDBFA3,#FBF8F1 45%,#D8CCB2);
+  /* 柱: マスターが生成した画像（MES-019）を左右に 1 本ずつ。幅 26px、上 8px から石段（下 18px）の上まで縦に伸ばす。
+     画像は左右対称なので右も反転しない（光は左上のまま） [assumed] */
   --pillars:
-    linear-gradient(var(--gold-hi),var(--gold-dk)) left 4px top 8px/26px 4px no-repeat,
-    linear-gradient(var(--gold),var(--gold-dk)) left 6px top 12px/22px 4px no-repeat,
-    var(--shaft) left 8px top 16px/18px calc(100% - 46px) no-repeat,
-    linear-gradient(var(--gold-hi),var(--gold-dk)) left 5px bottom 20px/24px 4px no-repeat,
-    linear-gradient(var(--gold-hi),var(--gold-dk)) right 4px top 8px/26px 4px no-repeat,
-    linear-gradient(var(--gold),var(--gold-dk)) right 6px top 12px/22px 4px no-repeat,
-    var(--shaft) right 8px top 16px/18px calc(100% - 46px) no-repeat,
-    linear-gradient(var(--gold-hi),var(--gold-dk)) right 5px bottom 20px/24px 4px no-repeat,
+    url("../master-images/20261217-6d5df76f-01.png") left 4px top 8px/26px calc(100% - 26px) no-repeat,
+    url("../master-images/20261217-6d5df76f-01.png") right 4px top 8px/26px calc(100% - 26px) no-repeat,
     linear-gradient(180deg,transparent calc(100% - 18px),#E4D9C4 calc(100% - 18px) calc(100% - 12px),#D3C6AB calc(100% - 12px) calc(100% - 6px),#BFB093 calc(100% - 6px));
   position:relative;margin-top:12px;display:flex;justify-content:center;align-items:flex-end;gap:8px;padding:20px 32px 28px;border:2px solid var(--gold);border-radius:6px;box-shadow:var(--lift),var(--frame);
   background:var(--pillars),var(--wall),var(--marble-tex)}
