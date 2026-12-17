@@ -21,7 +21,10 @@ rows=$(awk -F'|' '/^\|/ {
 }' "$map")
 fids=$(grep -oE '^### F-[0-9]{2}' .ai/mvp.md | sed 's/^### //')
 printf '%s\n' "$rows" | awk -F'\t' '$1 ~ /^#/' | grep -q . && { echo "brief-map: 1 列目に # の記号がある" >&2; exit 1; }
-grep -E '^#{2,4} ' .ai/brief.md | sed -E 's/^#{2,4} //' | while IFS= read -r h; do
+hn=$(grep -cE '^#{1,4} ' .ai/brief.md)
+rn=$(printf '%s\n' "$rows" | grep -c .)
+[ "$hn" -eq "$rn" ] || { echo "brief-map: 見出し $hn 個に対し表の行が $rn 行" >&2; exit 1; }
+grep -E '^#{1,4} ' .ai/brief.md | sed -E 's/^#{1,4} //' | while IFS= read -r h; do
     n=$(printf '%s\n' "$rows" | awk -F'\t' -v h="$h" '$1 == h' | wc -l | tr -d ' ')
     [ "$n" -eq 1 ] || { echo "brief-map: 見出し「$h」の行が $n 行" >&2; exit 1; }
 done
@@ -35,7 +38,10 @@ done
 for f in $fids; do
     printf '%s\n' "$rows" | awk -F'\t' -v f="$f" '$2 == f' | grep -q . || { echo "brief-map: $f が 2 列目にない" >&2; exit 1; }
 done
-for p in .ai/brief-map.md .ai/tickets/MES-008-brief-map.md .ai/tickets/MES-026-brief-map-subsections.md; do
+for p in .ai/brief-map.md .ai/tickets/MES-008-brief-map.md .ai/tickets/MES-026-brief-map-subsections.md .ai/tickets/MES-027-brief-map-align.md; do
     grep -qF "\`$p\`" .ai/INDEX.md || { echo "INDEX に $p の行がない" >&2; exit 1; }
 done
+# gaps の G の番号が重ならない（MES-027）
+dup=$(grep -oE '^\| G-[0-9]+' .ai/gaps.md | sort | uniq -d)
+[ -z "$dup" ] || { echo "gaps: G の番号が重なる: $dup" >&2; exit 1; }
 echo "check: ok"
