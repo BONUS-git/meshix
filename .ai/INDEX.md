@@ -13,11 +13,12 @@
 | ADR-0002 1 人のときの相棒の手番（OQ-005） | - | `.ai/adr/0002-1人のときは相棒を相手に協力して決める.md` |
 | ADR-0003 レシピの同梱と利用条件（OQ-007） | - | `.ai/adr/0003-レシピは利用条件の合う外部データを同梱する.md` |
 | 画面のデザイン（案 C ほしあかり）の意図・見た目・選んでもらう点 | - | `.ai/design/notes.md` |
-| 選ばれなかった案 A の背景の画像（画像の依頼 MES-001。モックからは指していない） | - | `.ai/design/mock/master-images/20261217-2d27a0ff-01.jpg` |
-| 選ばれなかった案 B の背景の画像（画像の依頼 MES-002。モックからは指していない） | - | `.ai/design/mock/master-images/20261217-d279636d-01.jpg` |
 | 案 C ほしあかり: 共通の CSS | - | `.ai/design/mock/c-hoshiakari/style.css` |
 | 案 C ほしあかり: 背景の仮の枠（画像の依頼 MES-003） | - | `.ai/design/mock/c-hoshiakari/bg.svg` |
-| 案 C ほしあかり: 背景の画像（画像の依頼 MES-003。マスターが生成） | - | `.ai/design/mock/master-images/20261217-74232e5e-01.jpg` |
+| 案 C ほしあかり: 時間帯の背景の見本（昼・夕・夜） | - | `.ai/design/mock/c-hoshiakari/sky.html` |
+| 案 C ほしあかり: 昼の背景の画像（画像の依頼 MES-001。マスターが生成） | - | `.ai/design/mock/master-images/20261217-2d27a0ff-01.jpg` |
+| 案 C ほしあかり: 夕の背景の画像（画像の依頼 MES-002。マスターが生成） | - | `.ai/design/mock/master-images/20261217-d279636d-01.jpg` |
+| 案 C ほしあかり: 夜の背景の画像（画像の依頼 MES-003。マスターが生成） | - | `.ai/design/mock/master-images/20261217-74232e5e-01.jpg` |
 | 案 C ほしあかり: ポムルの仮の枠（画像の依頼 MES-004） | - | `.ai/design/mock/c-hoshiakari/pomuru.svg` |
 | 案 C ほしあかり: ポムルの画像（画像の依頼 MES-004。マスターが生成） | - | `.ai/design/mock/master-images/20261217-c6226d6b-01.png` |
 | 案 C ほしあかり: ミズチャの仮の枠（画像の依頼 MES-005） | - | `.ai/design/mock/c-hoshiakari/mizucha.svg` |
