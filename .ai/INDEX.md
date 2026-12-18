@@ -14,6 +14,7 @@
 | ADR-0001 アレルギーの制限の持ち方（OQ-001） | - | `.ai/adr/0001-アレルギーは好みと別に持ち推測で解除しない.md` |
 | ADR-0002 1 人のときの相棒の手番（OQ-005） | - | `.ai/adr/0002-1人のときは相棒を相手に協力して決める.md` |
 | ADR-0003 レシピの同梱と利用条件（OQ-007） | - | `.ai/adr/0003-レシピは利用条件の合う外部データを同梱する.md` |
+| ADR-0004 端末と部品の構成・主な技術（M1 は端末内で動くスマホ向け Web アプリ） | - | `.ai/adr/0004-M1は端末内で動くスマホ向けWebアプリにする.md` |
 | 画面のデザイン（案 C ほしあかり）の意図・見た目・選んでもらう点 | - | `.ai/design/notes.md` |
 | 案 C ほしあかり: 共通の CSS | - | `.ai/design/mock/c-hoshiakari/style.css` |
 | 案 C ほしあかり: 背景の仮の枠（画像の依頼 MES-003） | - | `.ai/design/mock/c-hoshiakari/bg.svg` |
@@ -67,3 +68,7 @@
 | 地図と図: Mermaid のユースケース図を書く（MES-029） | - | `.ai/tickets/MES-029-usecase-diagram.md` |
 | 段階の評価（2026-12-18・設計（根幹）・M1。R-001〜R-009） | - | `.ai/reviews/0001-phase-evaluation-2026-12-18.md` |
 | 指摘の対応: M1 に向かう G-004〜G-008 のチケットを切る（MES-030。R-001） | - | `.ai/tickets/MES-030-gaps-m1-tickets.md` |
+| 決定: 端末と部品の構成・主な技術の ADR を書く（MES-032。目標の条件 4） | - | `.ai/tickets/MES-032-adr-platform-stack.md` |
+| 画像の依頼: 「残す」の板を 4.5:1 の濃さで作り直す（MES-033。G-005） | - | `.ai/tickets/MES-033-g005-keep-plate.md` |
+| 画像の依頼: 「外す」の板を 4.5:1 の濃さで作り直す（MES-034。G-006） | - | `.ai/tickets/MES-034-g006-drop-plate.md` |
+| 文書の修正: mvp.md §3 に G-007・G-008 の 3 行を足す（MES-035） | - | `.ai/tickets/MES-035-g007-g008-mvp-nonscope.md` |

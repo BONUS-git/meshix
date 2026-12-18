@@ -8,7 +8,7 @@
   --btn-ink:#4A3410;
   --metal:linear-gradient(180deg,#F8E7A8 0,#E2BE62 45%,#C9A04A 55%,#E6C877 100%);
   /* 大理石の面: マスターが生成した画像（MES-016）の中央を 1400px で切り出す。外周の金の枠と唐草は中心から ±495px より外にあり、幅 480px の本体では出ない。--marble-tex は .stage の壁が使う */
-  --marble-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.008 0.03' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .56 0 0 0 0 .46 0 0 0 0 .32 6 0 0 0 -3.1'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)' opacity='.45'/%3E%3C/svg%3E");
+  --marble-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.008 0.03' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .56 0 0 0 0 .46 0 0 0 0 .32 6 0 0 0 -3.1'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)' opacity='.45'/%3E%3C/svg%3E");
   --marble-face:url("../master-images/20261217-8fc7ce23-01.png") center/1400px 1400px no-repeat,var(--marble);
   /* 左上からの光: 上の縁に白い光、下に影、外に柔らかい影 */
   --lift:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -2px 0 rgba(143,107,38,.18),2px 4px 10px rgba(80,55,20,.28),0 1px 2px rgba(80,55,20,.3);
@@ -90,7 +90,11 @@ h2{font-size:18px}
 .kv{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
 .kv b{white-space:nowrap}
 /* 小札 */
-.plate{border-radius:6px;padding:0 8px;box-shadow:var(--lift)}
+/* 画像は小さい板に 1400px のまま敷くと模様の一部しか見えず、文字と重なる。板いっぱいに合わせ、文字の下に薄い無地の面を重ねる。画像が差し替わっても、仮の枠（単色）でも読める */
+.plate{border-radius:6px;padding:4px 10px;line-height:1.4;box-shadow:var(--lift);
+  background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.55)),url("../master-images/20261217-8fc7ce23-01.png") center/cover no-repeat,var(--marble);
+  color:var(--ink);font-weight:700;text-shadow:0 1px 0 #fff;min-width:0;max-width:100%;overflow-wrap:anywhere}
+b.plate.name{display:inline-block;box-sizing:border-box;font-size:18px}
 /* 区切り: 金の線と中央の神殿 */
 .rule{height:16px;background:
   linear-gradient(var(--gold),var(--gold)) left center/calc(50% - 18px) 1px no-repeat,
