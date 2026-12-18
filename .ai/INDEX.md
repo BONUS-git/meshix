@@ -65,3 +65,5 @@
 | 指摘の対応: brief-map にブリーフの小見出しの行を足す（MES-026） | - | `.ai/tickets/MES-026-brief-map-subsections.md` |
 | 指摘の対応: brief-map の見出しの対応を漏れなくし、mvp.md に合わせる（MES-027） | - | `.ai/tickets/MES-027-brief-map-align.md` |
 | 地図と図: Mermaid のユースケース図を書く（MES-029） | - | `.ai/tickets/MES-029-usecase-diagram.md` |
+| 段階の評価（2026-12-18・設計（根幹）・M1。R-001〜R-009） | - | `.ai/reviews/0001-phase-evaluation-2026-12-18.md` |
+| 指摘の対応: M1 に向かう G-004〜G-008 のチケットを切る（MES-030。R-001） | - | `.ai/tickets/MES-030-gaps-m1-tickets.md` |
