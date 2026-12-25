@@ -77,3 +77,4 @@
 | 段階の評価（2026-12-25・設計（根幹）・M1。R-010〜R-012） | - | `.ai/reviews/0002-phase-evaluation-2026-12-25.md` |
 | 指摘の対応: コンポーネント図を書く（MES-036。R-010） | - | `.ai/tickets/MES-036-component-diagram.md` |
 | 指摘の対応: 画像の依頼 MES-001〜006 を open に戻す（MES-037。R-011） | - | `.ai/tickets/MES-037-reopen-image-requests.md` |
+| 地図と図: ユースケース図とコンポーネント図に FR・ADR・確かめた M の欄をそろえる（MES-040。目標の条件 5） | - | `.ai/tickets/MES-040-diagram-trace-fields.md` |
