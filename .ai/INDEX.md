@@ -78,3 +78,5 @@
 | 指摘の対応: コンポーネント図を書く（MES-036。R-010） | - | `.ai/tickets/MES-036-component-diagram.md` |
 | 指摘の対応: 画像の依頼 MES-001〜006 を open に戻す（MES-037。R-011） | - | `.ai/tickets/MES-037-reopen-image-requests.md` |
 | 地図と図: ユースケース図とコンポーネント図に FR・ADR・確かめた M の欄をそろえる（MES-040。目標の条件 5） | - | `.ai/tickets/MES-040-diagram-trace-fields.md` |
+| 基盤構築: check.sh で各図の FR・ADR・確かめた M の行を点検する（MES-041。目標の条件 5） | - | `.ai/tickets/MES-041-diagram-trace-check.md` |
+| 基盤構築: M1 の FR を requirements.md に置く（MES-042。MES-041 の前に要る） | - | `.ai/tickets/MES-042-requirements-fr.md` |
