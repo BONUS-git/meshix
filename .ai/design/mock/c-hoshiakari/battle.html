@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>メシクロス 案C ほしあかり 協力の絞り込み</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+<div class="hud"><a href="candidates.html">← 候補</a><span>ターン&nbsp;3&nbsp;/&nbsp;6</span><span>手番&nbsp;こはる</span></div>
+<div class="stage enemy">
+<img class="mon sm" src="kimerarezu.svg" alt="キメラレズ（敵）" width="140" height="130">
+<div class="info">
+<span class="chip self-start">共通の敵</span>
+<b class="plate name">キメラレズ</b>
+<div class="kv plate"><span class="small">残り（候補）</span><b>3&nbsp;/&nbsp;5</b></div>
+<div class="gauge"><i class="w60"></i></div>
+</div>
+</div>
+<div class="board">
+<a class="tile" href="battle.html"><svg class="dish" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#FFF" stroke="#7A4A2A" stroke-width="2"/><rect x="10" y="17" width="28" height="9" rx="4.5" fill="#B5651D"/><rect x="12" y="27" width="24" height="8" rx="4" fill="#9C5416"/><circle cx="18" cy="21" r="1.2" fill="#FFF3D6"/><circle cx="27" cy="22" r="1.2" fill="#FFF3D6"/><circle cx="22" cy="31" r="1.2" fill="#FFF3D6"/></svg>照り焼き<small>100&nbsp;点</small></a>
+<a class="tile sel" href="battle.html"><svg class="dish" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#FFF" stroke="#7A4A2A" stroke-width="2"/><ellipse cx="17" cy="26" rx="9" ry="11" fill="#FFF8E7" stroke="#C9B18A"/><path d="M22 14c10 0 16 8 14 17-1 5-9 7-15 5z" fill="#D98A1F"/><circle cx="29" cy="24" r="2.5" fill="#F26B21"/><circle cx="32" cy="30" r="2.2" fill="#F26B21"/><circle cx="26" cy="31" r="2" fill="#5FA14A"/></svg>カレー<small><span class="ph">90&nbsp;点・</span><span class="ph">選択中</span></small></a>
+<a class="tile" href="battle.html"><svg class="dish" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#FFF" stroke="#7A4A2A" stroke-width="2"/><rect x="10" y="16" width="28" height="6" rx="3" fill="#C98A5E"/><rect x="12" y="24" width="26" height="6" rx="3" fill="#B9774A"/><path d="M14 36h20" stroke="#F2D98A" stroke-width="3" stroke-linecap="round"/></svg>生姜焼き<small>90&nbsp;点</small></a>
+<a class="tile out" href="battle.html"><svg class="dish" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#FFF" stroke="#7A4A2A" stroke-width="2"/><path d="M9 28c2-9 12-13 22-10 6 2 9 6 8 11-8 6-24 6-30-1z" fill="#F28B6B" stroke="#C25A3E" stroke-width="1.5"/><path d="M18 22l3 8M25 20l3 9M32 21l2 7" stroke="#FBC9B6" stroke-width="1.5"/><circle cx="36" cy="36" r="4" fill="#F7D94C"/></svg>焼き鮭<small>外した</small></a>
+<a class="tile out" href="battle.html"><svg class="dish" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#FFF" stroke="#7A4A2A" stroke-width="2"/><ellipse cx="24" cy="28" rx="14" ry="9" fill="#F0D184"/><path d="M13 28c4-6 18-6 22 0M16 31c4-4 12-4 16 0" fill="none" stroke="#D7B25C" stroke-width="1.6"/><path d="M18 19a6 5 0 0 1 12 0z" fill="#8B6B4E"/><rect x="22" y="19" width="4" height="5" fill="#E8D9C0"/></svg>パスタ<small>外した</small></a>
+<div class="tile empty"><small>空き枠</small></div>
+</div>
+<div class="win">
+<p class="note">この料理は？</p>
+<p class="big">野菜たっぷりカレー</p>
+<p class="note"><span class="ph">点数&nbsp;90</span><span class="ph">（こはるの苦手を</span> <span class="ph">1&nbsp;つ含む）</span></p>
+</div>
+<div class="rule" aria-hidden="true"></div>
+<div class="row2">
+<a class="btn keep" href="battle.html">残す</a>
+<a class="btn drop" href="battle.html">外す</a>
+</div>
+<div class="party">
+<div class="slot"><svg class="ava" viewBox="0 0 40 40" role="img" aria-label="そら"><circle cx="20" cy="20" r="18" fill="#FFD9B8" stroke="#5A3418" stroke-width="2.5"/><path d="M3 19C4 6 36 6 37 19 29 14 11 14 3 19z" fill="#5B3A29"/><circle cx="14" cy="23" r="2.2" fill="#2E1B12"/><circle cx="26" cy="23" r="2.2" fill="#2E1B12"/><path d="M16 29q4 3 8 0" fill="none" stroke="#5A3418" stroke-width="2" stroke-linecap="round"/></svg>そら</div>
+<div class="slot now"><svg class="ava" viewBox="0 0 40 40" role="img" aria-label="こはる"><circle cx="5" cy="23" r="5" fill="#3A3A7A"/><circle cx="35" cy="23" r="5" fill="#3A3A7A"/><circle cx="20" cy="20" r="16" fill="#FFD9B8" stroke="#5A3418" stroke-width="2.5"/><path d="M5 18C6 5 34 5 35 18 28 13 12 13 5 18z" fill="#3A3A7A"/><circle cx="14" cy="23" r="2.2" fill="#2E1B12"/><circle cx="26" cy="23" r="2.2" fill="#2E1B12"/><path d="M16 29q4 3 8 0" fill="none" stroke="#5A3418" stroke-width="2" stroke-linecap="round"/></svg>こはる<small>手番</small></div>
+<div class="slot"><img src="../master-images/20261217-c6226d6b-01.png" alt="ポムル" width="44" height="44">ポムル</div>
+<div class="slot"><img src="../master-images/20261217-4dccf346-01.png" alt="ミズチャ" width="44" height="44">ミズチャ</div>
+</div>
+<div class="bubble"><b class="ph">ミズチャ:</b> <span class="ph">にんじんを小さく刻んだ</span><span class="ph">カレーなら、</span><span class="ph">こはるさんも</span><span class="ph">食べやすいかも。</span> <span class="ph">これで折り合えない？</span></div>
+<div class="win"><p class="note"><span class="ph">外した料理は、</span><span class="ph">好みに保存しません。</span> <span class="ph">この回の絞り込みの</span><span class="ph">中だけで使います。</span></p></div>
+<a class="btn sub" href="recipe.html">1&nbsp;つに決まった（見本）</a>
+</main>
+</body>
+</html>
