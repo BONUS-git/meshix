@@ -1,5 +1,5 @@
 # MES-042 M1 の FR を requirements.md に置く
-状態: open
+状態: done
 M: M1
 種類: 基盤構築
 担当: ジョブ
@@ -22,6 +22,6 @@ M: M1
 
 ## 受け入れ確認
 
-- [ ] `.ai/requirements.md` があり、M1 の要件（待つ 3 件を除く）の REQ-NNN が、いずれかの FR の `- 要件: REQ-NNN` の行に書かれている
-- [ ] 各 FR に、対応する F-NN が書かれている
-- [ ] `sh scripts/check.sh` が通る
+- [x] `.ai/requirements.md` があり、M1 の要件（待つ 3 件を除く）の REQ-NNN が、いずれかの FR の `- 要件: REQ-NNN` の行に書かれている
+- [x] 各 FR に、対応する F-NN が書かれている
+- [x] `sh scripts/check.sh` が通る
