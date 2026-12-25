@@ -72,3 +72,6 @@
 | 画像の依頼: 「残す」の板を 4.5:1 の濃さで作り直す（MES-033。G-005） | - | `.ai/tickets/MES-033-g005-keep-plate.md` |
 | 画像の依頼: 「外す」の板を 4.5:1 の濃さで作り直す（MES-034。G-006） | - | `.ai/tickets/MES-034-g006-drop-plate.md` |
 | 文書の修正: mvp.md §3 に G-007・G-008 の 3 行を足す（MES-035） | - | `.ai/tickets/MES-035-g007-g008-mvp-nonscope.md` |
+| 段階の評価（2026-12-25・設計（根幹）・M1。R-010〜R-012） | - | `.ai/reviews/0002-phase-evaluation-2026-12-25.md` |
+| 指摘の対応: コンポーネント図を書く（MES-036。R-010） | - | `.ai/tickets/MES-036-component-diagram.md` |
+| 指摘の対応: 画像の依頼 MES-001〜006 を open に戻す（MES-037。R-011） | - | `.ai/tickets/MES-037-reopen-image-requests.md` |
