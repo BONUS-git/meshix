@@ -8,6 +8,7 @@
 | MVP の定義（中心の体験・M1 の機能） | - | `.ai/mvp.md` |
 | 要件ごとの向かう M・仕様・受け入れ条件・前提 | - | `.ai/allocation.md` |
 | M1 のアクター（利用者・協力する相手・相棒）とユースケース（F-01〜F-07） | `.ai/diagrams/usecase.md` | `.ai/mvp.md` §1・§2 |
+| M1 の部品（画面・規則・保存・同梱データ）と依る向き | `.ai/diagrams/component.md` | ADR-0004 の「## 決定」 |
 | ブリーフの節ごとの対応（F-01〜F-07 か入れないと理由） | - | `.ai/brief-map.md` |
 | 決めきれないこと・マスターへの問い | - | `.ai/open-questions.md` |
 | 持ち越し（G-001〜013。M1 のあとに向かう答えと M1 の中の残り） | - | `.ai/gaps.md` |
@@ -46,9 +47,9 @@
 | 案 C ほしあかり: 協力の絞り込み（F-05） | - | `.ai/design/mock/c-hoshiakari/battle.html` |
 | 案 C ほしあかり: 決定とレシピ（F-06） | - | `.ai/design/mock/c-hoshiakari/recipe.html` |
 | 案 C ほしあかり: 相棒（F-07） | - | `.ai/design/mock/c-hoshiakari/partner.html` |
-| 画像の依頼: 案 A の背景（MES-001） | - | `.ai/tickets/MES-001.md` |
-| 画像の依頼: 案 B の背景（MES-002） | - | `.ai/tickets/MES-002.md` |
-| 画像の依頼: 案 C の背景（MES-003） | - | `.ai/tickets/MES-003.md` |
+| 画像の依頼: 案 C の昼の背景（MES-001） | - | `.ai/tickets/MES-001.md` |
+| 画像の依頼: 案 C の夕の背景（MES-002） | - | `.ai/tickets/MES-002.md` |
+| 画像の依頼: 案 C の夜の背景（MES-003） | - | `.ai/tickets/MES-003.md` |
 | 画像の依頼: 相棒ポムル（MES-004） | - | `.ai/tickets/MES-004.md` |
 | 画像の依頼: 相棒ミズチャ（MES-005） | - | `.ai/tickets/MES-005.md` |
 | 画像の依頼: 卵・段階 3/5（MES-006） | - | `.ai/tickets/MES-006.md` |
