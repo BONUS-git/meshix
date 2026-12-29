@@ -34,7 +34,8 @@
 | 案 C ほしあかり: 大理石の面の画像（画像の依頼 MES-016。マスターが生成） | - | `.ai/design/mock/master-images/20261217-8fc7ce23-01.png` |
 | 案 C ほしあかり: 窓の金の縁の画像（画像の依頼 MES-017。マスターが生成） | - | `.ai/design/mock/master-images/20261217-577cfd2c-01.png` |
 | 案 C ほしあかり: 舞台の柱の画像（画像の依頼 MES-019。マスターが生成） | - | `.ai/design/mock/master-images/20261217-6d5df76f-01.png` |
-| 案 C ほしあかり: 「残す」ボタンの板の画像（画像の依頼 MES-021。マスターが生成） | - | `.ai/design/mock/master-images/20261217-1b23dca3-01.png` |
+| 案 C ほしあかり: 「残す」ボタンの板の画像（画像の依頼 MES-021。マスターが生成。MES-033 で作り直したため今は使わない） | - | `.ai/design/mock/master-images/20261217-1b23dca3-01.png` |
+| 案 C ほしあかり: 「残す」ボタンの板の画像（作り直し。画像の依頼 MES-033。マスターが生成。今の `.btn.keep` が使う） | - | `.ai/design/mock/master-images/20261229-732dd7b7-01.png` |
 | 案 C ほしあかり: 金のメダルの画像（画像の依頼 MES-023。マスターが生成） | - | `.ai/design/mock/master-images/20261217-74313e84-01.png` |
 | 案 C ほしあかり: 破風の画像（画像の依頼 MES-018。マスターが生成） | - | `.ai/design/mock/master-images/20261217-ea751ca4-01.png` |
 | 案 C ほしあかり: 「外す」のテラコッタの板の画像（画像の依頼 MES-022。マスターが生成。MES-034 で作り直したため今は使わない） | - | `.ai/design/mock/master-images/20261217-8e1977a4-01.png` |
