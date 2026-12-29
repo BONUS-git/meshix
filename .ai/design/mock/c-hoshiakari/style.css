@@ -33,7 +33,7 @@ body{margin:0;min-height:100vh;color:var(--ink);overflow-wrap:anywhere;
   background:#2E2670 url("../master-images/20261229-22386c22-01.jpg") center top/cover no-repeat fixed}
 /* 時間帯の背景（端末の時刻で切り替える。モックは静的なので sky.html で並べて見せる） */
 .sky-hiru{background:#CDEBFF url("../master-images/20261217-2d27a0ff-01.jpg") center top/cover no-repeat}
-.sky-yugure{background:#F4B8CF url("../master-images/20261217-d279636d-01.jpg") center top/cover no-repeat}
+.sky-yugure{background:#F4B8CF url("../master-images/20261229-c319477b-01.jpg") center top/cover no-repeat}
 .sky-yoru{background:#2E2670 url("../master-images/20261229-22386c22-01.jpg") center top/cover no-repeat}
 body.sky-hiru,body.sky-yugure,body.sky-yoru{background-attachment:fixed}
 
@@ -48,7 +48,7 @@ body.sky-hiru,body.sky-yugure,body.sky-yoru{background-attachment:fixed}
 .win.dash,.win.ng,.tile.out,.tile.ng,.tile.empty{border-image:none}
 .sky{aspect-ratio:9/16;width:100%;max-width:300px;border-radius:10px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:12px;margin:3px auto 0}
 .sky.sky-hiru{background:#CDEBFF url("../master-images/20261217-2d27a0ff-01.jpg") center top/cover no-repeat}
-.sky.sky-yugure{background:#F4B8CF url("../master-images/20261217-d279636d-01.jpg") center top/cover no-repeat}
+.sky.sky-yugure{background:#F4B8CF url("../master-images/20261229-c319477b-01.jpg") center top/cover no-repeat}
 .sky.sky-yoru{background:#2E2670 url("../master-images/20261229-22386c22-01.jpg") center top/cover no-repeat}
 .skies{display:flex;flex-direction:column;gap:16px}
 .skies figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:8px}
