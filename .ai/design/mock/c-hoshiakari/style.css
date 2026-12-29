@@ -30,11 +30,11 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;min-height:100vh;color:var(--ink);overflow-wrap:anywhere;
   font:16px/1.7 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;
   font-feature-settings:"palt";letter-spacing:.02em;line-break:strict;
-  background:#2E2670 url("../master-images/20261217-74232e5e-01.jpg") center top/cover no-repeat fixed}
+  background:#2E2670 url("../master-images/20261229-22386c22-01.jpg") center top/cover no-repeat fixed}
 /* 時間帯の背景（端末の時刻で切り替える。モックは静的なので sky.html で並べて見せる） */
 .sky-hiru{background:#CDEBFF url("../master-images/20261217-2d27a0ff-01.jpg") center top/cover no-repeat}
 .sky-yugure{background:#F4B8CF url("../master-images/20261217-d279636d-01.jpg") center top/cover no-repeat}
-.sky-yoru{background:#2E2670 url("../master-images/20261217-74232e5e-01.jpg") center top/cover no-repeat}
+.sky-yoru{background:#2E2670 url("../master-images/20261229-22386c22-01.jpg") center top/cover no-repeat}
 body.sky-hiru,body.sky-yugure,body.sky-yoru{background-attachment:fixed}
 
 /* 大理石の面（共通）: 金の縁・二重線・柔らかい影 */
@@ -49,7 +49,7 @@ body.sky-hiru,body.sky-yugure,body.sky-yoru{background-attachment:fixed}
 .sky{aspect-ratio:9/16;width:100%;max-width:300px;border-radius:10px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:12px;margin:3px auto 0}
 .sky.sky-hiru{background:#CDEBFF url("../master-images/20261217-2d27a0ff-01.jpg") center top/cover no-repeat}
 .sky.sky-yugure{background:#F4B8CF url("../master-images/20261217-d279636d-01.jpg") center top/cover no-repeat}
-.sky.sky-yoru{background:#2E2670 url("../master-images/20261217-74232e5e-01.jpg") center top/cover no-repeat}
+.sky.sky-yoru{background:#2E2670 url("../master-images/20261229-22386c22-01.jpg") center top/cover no-repeat}
 .skies{display:flex;flex-direction:column;gap:16px}
 .skies figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:8px}
 .skies figcaption{border-radius:8px;padding:4px 12px;font-weight:700;text-align:center}
