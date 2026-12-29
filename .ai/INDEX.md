@@ -37,7 +37,8 @@
 | 案 C ほしあかり: 「残す」ボタンの板の画像（画像の依頼 MES-021。マスターが生成） | - | `.ai/design/mock/master-images/20261217-1b23dca3-01.png` |
 | 案 C ほしあかり: 金のメダルの画像（画像の依頼 MES-023。マスターが生成） | - | `.ai/design/mock/master-images/20261217-74313e84-01.png` |
 | 案 C ほしあかり: 破風の画像（画像の依頼 MES-018。マスターが生成） | - | `.ai/design/mock/master-images/20261217-ea751ca4-01.png` |
-| 案 C ほしあかり: 「外す」のテラコッタの板の画像（画像の依頼 MES-022。マスターが生成） | - | `.ai/design/mock/master-images/20261217-8e1977a4-01.png` |
+| 案 C ほしあかり: 「外す」のテラコッタの板の画像（画像の依頼 MES-022。マスターが生成。MES-034 で作り直したため今は使わない） | - | `.ai/design/mock/master-images/20261217-8e1977a4-01.png` |
+| 案 C ほしあかり: 「外す」のテラコッタの板の画像（作り直し。画像の依頼 MES-034。マスターが生成。今の `.btn.drop` が使う） | - | `.ai/design/mock/master-images/20261229-1a5fea46-01.png` |
 | 案 C ほしあかり: 主ボタンの金の板の画像（画像の依頼 MES-020。マスターが生成） | - | `.ai/design/mock/master-images/20261217-1fc6a550-01.png` |
 | 案 C ほしあかり: キメラレズの絵 | - | `.ai/design/mock/c-hoshiakari/kimerarezu.svg` |
 | 案 C ほしあかり: タイトル | - | `.ai/design/mock/c-hoshiakari/index.html` |
