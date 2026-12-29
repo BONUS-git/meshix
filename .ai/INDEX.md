@@ -22,7 +22,7 @@
 | 案 C ほしあかり: 共通の CSS | - | `.ai/design/mock/c-hoshiakari/style.css` |
 | 案 C ほしあかり: 背景の仮の枠（画像の依頼 MES-003） | - | `.ai/design/mock/c-hoshiakari/bg.svg` |
 | 案 C ほしあかり: 時間帯の背景の見本（昼・夕・夜） | - | `.ai/design/mock/c-hoshiakari/sky.html` |
-| 案 C ほしあかり: 昼の背景の画像（画像の依頼 MES-001。マスターが生成） | - | `.ai/design/mock/master-images/20261217-2d27a0ff-01.jpg` |
+| 案 C ほしあかり: 昼の背景の画像（画像の依頼 MES-001。マスターが生成） | - | `.ai/design/mock/master-images/20261229-1f294c90-01.jpg` |
 | 案 C ほしあかり: 夕の背景の画像（画像の依頼 MES-002。マスターが生成） | - | `.ai/design/mock/master-images/20261229-c319477b-01.jpg` |
 | 案 C ほしあかり: 夜の背景の画像（画像の依頼 MES-003。マスターが生成） | - | `.ai/design/mock/master-images/20261229-22386c22-01.jpg` |
 | 案 C ほしあかり: ポムルの仮の枠（画像の依頼 MES-004） | - | `.ai/design/mock/c-hoshiakari/pomuru.svg` |
