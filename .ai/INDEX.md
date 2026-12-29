@@ -26,7 +26,7 @@
 | 案 C ほしあかり: 夕の背景の画像（画像の依頼 MES-002。マスターが生成） | - | `.ai/design/mock/master-images/20261217-d279636d-01.jpg` |
 | 案 C ほしあかり: 夜の背景の画像（画像の依頼 MES-003。マスターが生成） | - | `.ai/design/mock/master-images/20261217-74232e5e-01.jpg` |
 | 案 C ほしあかり: ポムルの仮の枠（画像の依頼 MES-004） | - | `.ai/design/mock/c-hoshiakari/pomuru.svg` |
-| 案 C ほしあかり: ポムルの画像（画像の依頼 MES-004。マスターが生成） | - | `.ai/design/mock/master-images/20261217-c6226d6b-01.png` |
+| 案 C ほしあかり: ポムルの画像（画像の依頼 MES-004。マスターが生成） | - | `.ai/design/mock/master-images/20261229-bbe574b1-01.png` |
 | 案 C ほしあかり: ミズチャの仮の枠（画像の依頼 MES-005） | - | `.ai/design/mock/c-hoshiakari/mizucha.svg` |
 | 案 C ほしあかり: ミズチャの画像（画像の依頼 MES-005。マスターが生成） | - | `.ai/design/mock/master-images/20261229-b0e1da3c-01.png` |
 | 案 C ほしあかり: 卵の仮の枠（画像の依頼 MES-006） | - | `.ai/design/mock/c-hoshiakari/egg.svg` |
